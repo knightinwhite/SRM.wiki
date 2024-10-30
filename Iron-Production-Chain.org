@@ -24,7 +24,7 @@
 | Iron Pellets       | Former      | Iron Ore                  | None                   | Iron Ore is processed into Iron Pellets, which provide a more efficient input for smelting.     | Used as high-efficiency input for producing Molten Iron.                                     |
 | Molten Iron        | Furnace     | Iron Pellets + Hydrogen   | Steam, Molten Slag     | Iron Pellets are reduced in the Furnace using Hydrogen, producing Molten Iron, Steam, and Molten Slag. | Base material for casting Iron Ingots or other iron products.                                |
 | Iron Ingot         | Former      | Molten Iron               | None                   | Molten Iron is solidified into Iron Ingots, ready for further processing.                       | Base component for various iron products.                                                    |
-| Iron Powder        | Grinder     | Iron Ingot                | None                   | Iron Ingots are ground into a fine powder, suited for high-precision and alloying processes.    | Used in high-precision manufacturing and alloy production.                                   |
+| Iron Powder        | Former      | Iron Ingot                | None                   | Iron Ingots are ground into a fine powder, suited for high-precision and alloying processes.    | Used in high-precision manufacturing and alloy production.                                   |
 | Iron Rod           | Former      | Iron Ingot                | None                   | Iron Ingots are shaped into rods, serving as a versatile base for shafts, screws, and rebars.   | Essential for machine parts and building reinforcements.                                     |
 | Iron Plate         | Former      | Iron Ingot                | None                   | Iron Ingots are shaped into plates, which serve as a base for sheets and pipes.                 | Basic material for structural components and heavy-duty assemblies.                          |
 | Iron Screw         | Former      | Iron Rod                  | None                   | Iron Rods are crafted into screws, which are essential fasteners in machinery and equipment.    | Fasteners for assembling machinery and equipment.                                            |
@@ -35,20 +35,42 @@
 
 
 ** Production Tips
-   - *Optimize Mining*: Equip miners on Iron Nodes with Power Shards to increase output, especially if demand for steel products is high.
-   - *Processing Layout*: Position Smelters and Constructors near Iron Nodes to reduce transport time.
-   - *Upgrade Efficiency*: Use Conveyor Belts and Storage Containers to handle surplus iron ore, iron ingots, and steel ingots, avoiding production bottlenecks.
-   - *Consider Alternate Recipes*: If alternate recipes for steel beams or pipes are unlocked, evaluate them for potential improvements in efficiency and output.
+   - *Optimize Mining*: nsure miners on Iron Nodes are equipped with Power Shards to increase output, especially if demand for concrete is high.
+   - *Processing Layout*: Position Furnaces and Formers near Iron Nodes to reduce transport time.
+   - *Upgrade Efficiency*: Use Storage Containers, Dimensional Depos and AWESOME Sinks to handle surplus products and byproducts to avoid production bottlenecks.
+
+Step 1: Place a Miner on a Limestone Node, note you don’t get only Limestone, but Gravel and Sand as well - they’ll need to be processed or discarded somehow.
+Step 2: With a Spliter, split Limestone, Sand and Gravel.
+Step 3: Use Sand and Gravel in a Constructor to produce Aggregate. Also bring Limestone to a Furnace to procude Lime.
+Step 4: The Furnaces produces Carbon Dioxide in the process, in the beggining the best to do with it is discard in a AWESOME Sink.
+Step 5: Bring Lime to another Furnace to procuce Cement.
+Step 6: Remember to discard Carbon Dioxide of this furnace as well.
+Step 4: Combine Aggregate with Cement to produce concrete in a Assembler. For start you don’t have to think in other kinds of concrete.
 
 ** Starter Production Chain Layout
    This layout will guide you in setting up an efficient iron production line in the beginning:
 
-   *Step 1*: Place a Miner on an Iron Node; note that in some cases, other resources like Vanadium may also be extracted and need processing or discarding.
-   *Step 2*: Use a Splitter to separate Iron Ore and any additional resources.
-   *Step 3*: Send Iron Ore to a Smelter to produce Iron Ingots.
-   *Step 4*: Use Iron Ingots directly or combine them with Carbon in a Foundry to produce Steel Ingots. 
-   *Step 5*: For starter setups, Iron Ingots are mainly converted into Iron Plates and Rods in Constructors for basic constructions.
-   *Step 6*: As production scales, route some Steel Ingots to Assemblers or Constructors to produce Steel Beams and Steel Pipes as needed.
+   *Step 1*: Place a Miner on an Iron Node. Alongside Iron Ore, you will also obtain Vanadium, which currently has no use. Use a Splitter to separate Vanadium and direct it to an AWESOME Sink for disposal.
+
+   *Step 2*: Extract Water from a nearby water source using a Water Extractor. This will be needed for Hydrogen production.
+
+   *Step 3*: Send Water to an Chemical Plant to split it into Hydrogen and Oxygen. The Hydrogen will be used in the iron smelting process. Oxygen, which has no immediate use, can also be discarded in an AWESOME Sink for now.
+
+   *Step 4*: Direct Iron Ore to a Former to produce Iron Pellets, which provide a more efficient input for smelting and improve output quality.
+
+   *Step 5*: Send Iron Pellets and Hydrogen to a Furnace. This combination produces Molten Iron as the main product, with Steam and Molten Slag as byproducts. Steam and Molten Slag should be further processed or discarded.
+
+   *Step 6*: Transfer Molten Slag to a Former to cool and solidify it into Slag. The Slag can then be:
+      - Sent to a second Former to be turned into Aggregate, which can be used in later construction processes.
+      - Alternatively, if Aggregate isn’t needed, it can be sent directly to an AWESOME Sink for disposal.
+
+   *Step 7*: Transfer the Molten Iron to another Former to produce Iron Ingots. These ingots serve as the foundation for a variety of products and further processing.
+
+   *Step 8*: For early production needs, direct Iron Ingots to Formers to produce Iron Rods and Iron Plates. These can then be further processed as follows:
+      - *Iron Rods*: Can be turned into Iron Screws, Iron Shafts, and Iron Rebars as needed.
+      - *Iron Plates*: Can be used to create Iron Sheets or Iron Pipes for basic construction and structural applications.
+
+   *Step 9*: If Iron Powder is required, use a Former to process Iron Ingots into powder, suitable for high-precision applications and alloy production.
 
 ** Conclusion
    Mastering the iron production chain is crucial for building and expanding factory infrastructure. Efficient management of iron resources will support both foundational manufacturing needs and advanced production, paving the way for future factory growth.

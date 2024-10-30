@@ -14,7 +14,7 @@
    |--------------+--------------------+---------------+---------------------------------------------------------------------------------------------------------+------------------------------------------------------|
    | Iron Pellets       | None | Former                       | Iron Ore is processed into Iron Pellets, which provide a more efficient input for smelting.     | Used as high-efficiency input for producing Molten Iron.                                     |
 
-** Iron Processing
+** Further Processing
    Iron ingots can be further processed into advanced materials. Here’s a look at advanced production options:
 
 | Product            | Facility    | Ingredients               | Byproducts            | Description                                                                                     | Uses                                                                                         |

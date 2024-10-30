@@ -1,0 +1,48 @@
+* Limestone Production Chain
+   This page covers the entire limestone production chain, from extraction to final products, with tips on how to maximize efficiency and output.
+
+** Overview
+   Limestone is primarily used for producing concrete, which is essential for building foundations and structures. It can also be processed into lime, for other aplications.
+
+** Limestone Extraction
+   - *Node Type*: Limestone Node
+   - *Extraction Method*: Requires a Miner placed on a Limestone Node to automatically harvest limestone.
+
+** Primary Limestone Processing
+   Once limestone is extracted, it can be processed into various products through different facilities:
+
+   | *Product*    | *Byproducts*    | *Facility*    | *Description*                                                                                     | *Uses*                                               |
+   |--------------+--------------+---------------+---------------------------------------------------------------------------------------------------+------------------------------------------------------|
+   | Lime         | Carbon Dioxide         | Furnace       | The furnace heats the Limestone to a high temperature, causing it to decompose into Lime and release CO₂.          | Cement production, glassmaking                       |
+
+** Lime Processing
+   Lime can be further processed into advanced materials. Here’s a look at advanced production options:
+
+| Product             | Facility | Ingredients                   | Byproducts | Description                                                                                          | Uses                                                                                   |
+|---------------------|----------|-------------------------------|------------|------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| Cement              | Furnace  | Lime                          | CO₂        | Lime is heated in the Furnace, releasing CO₂ and forming clinker, which is then ground into fine cement.   | Cement forms the basis for concrete when combined with other materials.               |
+| Glass               | Furnace  | Lime + Silica                 | None       | Silica and lime are melted together in a furnace and then cooled to form solid glass sheets or shapes.| Essential in optics and various structural applications.                               |
+| Concrete            | Assembler    | Cement + Aggregate + Water           | None       | Cement is mixed with Aggregate and water to create a dense, moldable material. | Foundational material for factory expansions and robust building structures.          |
+| Lightweight Concrete| Assembler    | Concrete + Expanded Aggregate | None       | Concrete is combined with Expanded Aggregate, reducing density and weight while retaining strength.  | Offers a reduced-weight for specific structural builds.                        |
+| Reinforced Concrete | Assembler    | Concrete + Steel Rebars       | None       | Concrete is poured over steel rebars, creating a strong composite material that resists tensile stress. | Essential for supporting large factory structures, advanced buildings, and heavy machinery. |
+
+
+** Production Tips
+   - *Optimize Mining*: Ensure miners on Limestone Nodes are equipped with Power Shards to increase output, especially if demand for concrete is high.
+   - *Processing Layout*: Arrange Crushers and Constructors close to Limestone Nodes to minimize transport time.
+   - *Upgrade Efficiency*: Use Conveyor Belts and Storage Containers to handle surplus limestone, sand, and gravel to avoid production bottlenecks.
+   - *Consider Alternate Recipes*: If you unlock alternate recipes for reinforced concrete or silica, weigh their benefits to decide the best chain for your needs.
+
+** Starter Production Chain Layout
+   This layout will help guide you in setting up an efficient limestone production line in the beggining:
+
+   *Step 1*: Place a Miner on a Limestone Node, note you don't get only Limestone, but Gravel and Sand as well - they'll need to be processed or discarded somehow.
+   *Step 2*: With a Spliter, split Limestone, Sand and Gravel.
+   *Step 3*: Use Sand and Gravel in a Constructor to produce Aggregate. Also bring Limestone to a Furnace to procude Lime.
+   *Step 4*: The Furnaces produces Carbon Dioxide in the process, in the beggining the best to do with it is discard in a AWESOME Sink.
+   *Step 5*: Bring Lime to another Furnace to procuce Cement.
+   *Step 6*: Remember to discard Carbon Dioxide of this furnace as well.
+   *Step 4*: Combine Aggregate with Cement to produce concrete in a Assembler. For start you don't have to think in other kinds of concrete.
+
+** Conclusion
+   Mastering the limestone production chain is essential for building a stable foundation in your factory. With efficient processing and resource management, limestone can support both basic construction needs and advanced manufacturing processes.

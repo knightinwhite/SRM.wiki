@@ -1,0 +1,91 @@
+#+TITLE: Raw Materials
+#+OPTIONS: toc:nil
+
+  Raw resources are the foundation of your factory, collected directly from the environment with minimal processing. Here’s a breakdown of how to gather and utilize them effectively:
+
+** Ores & Oil
+   Found in *Nodes* — specific points across the landscape — these resources are vital for early production. *Miners* can automate the collection of ores, while *Oil Extractors* tap into oil Nodes to fuel advanced production lines and power generation.
+
+** Water, Nitrogen & Oil Wells
+   Some resources like *water*, *nitrogen*, and *oil* are located in specialized *Wells*, which require *Well Pressurizers* to prepare for extraction. Once pressurized, *Well Extractors* can efficiently draw these resources, supporting key production processes, cooling systems, and fuel supplies.
+
+** Brine
+   The seas of Massage-2 (AB)b are rich in *Brine*, a valuable raw material easily gathered with *Water Extractors*. Brine can be rapidly collected, though it often requires desalination before it’s ready for use in most factory applications.
+
+** Atmospheric Gases: Oxygen & Nitrogen
+   *Oxygen* and *nitrogen* can be harvested directly from the atmosphere using *PSA Air Filters*. These gases play an essential role in high-tech manufacturing and advanced refining, fueling a range of complex industrial processes.
+
+** Organic Materials: Leaves & Wood
+   *Leaves* and *wood* are versatile, easily accessible resources that can be gathered by hand or in bulk with a *Chainsaw*. Ideal for early-game energy needs, these materials are a sustainable source for biofuel, making them invaluable in the early stages of factory development.
+
+
+* Raw Materials List
+  Below is a categorized list of all raw materials, including key details and links to more information on each item.
+
+** Minerals
+*** Limestone Node
+  - [[Limestone][Limestone]]: Core material for concrete production.
+  - [[Sand][Sand]]: Basic construction material, used in glass and silica production.
+  - [[Gravel][Gravel]]: Useful in construction processes, often mixed with sand or concrete.
+
+*** Coal Node
+  - [[Coal][Coal]]: Used for power generation and various industrial processes and reactions.
+  - [[Coal_Refuse][Coal Refuse]]: Byproduct used in mixed materials and low-grade fuel.
+  - [[Gravel][Gravel]]: As above.
+
+*** Sulfuroid Node
+  - [[Sulfur][Sulfur]]: A combustible mineral with applications in explosives.
+  - This node also produces metal souces (Zinc, Lead) - see below.
+
+*** Granitoid Node
+  - [[Raw_Quartz][Raw Quartz]]: A crystal-based resource used in optics and advanced components.
+  - This node also produces metal souces (Tin, Rutile) - see below.
+
+** Metal Sources
+*** Iron Node
+  - [[Iron_Ore][Iron Ore]]: A basic and widely available resource, essential for early-game construction and power, as well for machinery and steel making.
+  - [[Vanadium][Vanadium]]: A rare metal on Earth, used for strengthening steel and advanced alloys.
+
+*** Copper Node
+  - [[Copper_Ore][Copper Ore]]: Vital for wiring and electronic components.
+  - [[Cobalt][Cobalt]]: Integral to electronics and energy storage applications.
+  - [[Nickel][Nickel]]: Key for crafting durable alloys and industrial-grade components.
+
+*** Sulfuroid Node
+  - [[Zinc][Zinc]]: Used in corrosion-resistant materials and alloy crafting.
+  - [[Lead][Lead]]: Essential for batteries and radiation shielding.
+  - This node also produces Sulfur, a mineral.
+
+*** Granitoid Node
+  - [[Tin_Ore][Tin Ore]]: Used for crafting alloys and advanced electronics.
+  - [[Rutile][Rutile]]: Titanium ore used in high-strength metal production.
+  - This node also produces Raw Quartz, a mineral.
+
+*** Caterium Node
+  - [[Caterium_Ore][Caterium Ore]]: A rare ore used in advanced electronics and high-tech components.
+
+*** Bauxite Node
+  - [[Bauxite][Bauxite]]: The primary source of aluminum, used in lightweight structures.
+
+*** Uranium Node
+  - [[Uranium][Uranium]]: Radioactive material used for nuclear fuel and power generation.
+
+** Fluids and Gases
+  - [[Water][Water]]: A versatile fluid required for various production processes and cooling.
+  - [[Crude_Oil][Crude Oil]]: The basis for many advanced petrochemical products.
+  - [[Brine_Water][Brine Water]]: Extracted from the sea, used for magnesium extraction and desalination.
+  - [[Nitrogen_Gas][Nitrogen Gas]]: Used in advanced manufacturing processes that require inert gases.
+  - [[Oxygen][Oxygen]]: Essential for alloying processes and metal refining.
+
+** Special and Alien Resources
+  - [[SAM][S.A.M. Ore]]: Rare alien material with mysterious applications.
+  - [[Power_Slug][Power Slug]]: Alien lifeforms used to produce Power Shards for machine overclocking.
+  - [[Mercer_Sphere][Mercer Sphere]]: A mysterious alien item with unknown applications.
+  - [[Somersloop][Somersloop]]: Rare alien artifact; its function is yet to be fully understood.
+  - [[Alien_Protein][Alien Protein]]: Biomaterial extracted from alien creatures, useful for research and biofuel.
+
+** Organic Resources
+  - [[Leaves][Leaves]]: Easily gathered organic matter used in early-game biofuel production.
+  - [[Wood][Wood]]: Larger biomass resource, ideal for crafting solid biofuels and advanced organic materials.
+
+

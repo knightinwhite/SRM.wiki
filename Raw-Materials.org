@@ -3,19 +3,19 @@
 
   Raw resources are the foundation of your factory, collected directly from the environment with minimal processing. Here’s a breakdown of how to gather and utilize them effectively:
 
-** Ores & Oil
-   Found in *Nodes* — specific points across the landscape — these resources are vital for early production. *Miners* can automate the collection of ores, while *Oil Extractors* tap into oil Nodes to fuel advanced production lines and power generation.
+*** Ores & Oil
+   Found in [[Resource-Nodes][Nodes]] — specific points across the landscape — these resources are vital for early production. *Miners* can automate the collection of ores, while *Oil Extractors* tap into oil Nodes to fuel advanced production lines and power generation.
 
-** Water, Nitrogen & Oil Wells
+*** Water, Nitrogen & Oil Wells
    Some resources like *water*, *nitrogen*, and *oil* are located in specialized *Wells*, which require *Well Pressurizers* to prepare for extraction. Once pressurized, *Well Extractors* can efficiently draw these resources, supporting key production processes, cooling systems, and fuel supplies.
 
-** Brine
+*** Brine
    The seas of Massage-2 (AB)b are rich in *Brine*, a valuable raw material easily gathered with *Water Extractors*. Brine can be rapidly collected, though it often requires desalination before it’s ready for use in most factory applications.
 
-** Atmospheric Gases: Oxygen & Nitrogen
+*** Atmospheric Gases: Oxygen & Nitrogen
    *Oxygen* and *nitrogen* can be harvested directly from the atmosphere using *PSA Air Filters*. These gases play an essential role in high-tech manufacturing and advanced refining, fueling a range of complex industrial processes.
 
-** Organic Materials: Leaves & Wood
+*** Organic Materials: Leaves & Wood
    *Leaves* and *wood* are versatile, easily accessible resources that can be gathered by hand or in bulk with a *Chainsaw*. Ideal for early-game energy needs, these materials are a sustainable source for biofuel, making them invaluable in the early stages of factory development.
 
 

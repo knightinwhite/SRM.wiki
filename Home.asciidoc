@@ -1,0 +1,115 @@
+__NOTOC__
+
+= Welcome to ''Satisfactory: Real Machination'' =
+''“We shape our tools, and thereafter our tools shape us.” – Marshall McLuhan''
+
+== About the Mod ==
+''Satisfactory: Real Machination'' (SRM) is a complete overhaul of ''Satisfactory'', designed to bring more realistic industrial processes into the game while staying true to the original game’s philosophy. Here, you'll find detailed information on all resources, production lines, and mechanics unique to SRM, helping you master complex systems and optimize your factory.
+
+== Why You’ll Love ''Real Machination'' ==
+* '''12 Entirely New Raw Materials''' – Expands resource diversity with added realism. See the full list in our [[Raw Materials]] section.
+* '''Realistic Production Chains''' – Refined recipes and production flows inspired by real-life industrial processes, balanced for gameplay. Learn more in [[Production Chains]].
+* '''Integrated In-Game Tutorials''' – Gameplay tutorials to help new players master core mechanics. Visit our [[Getting Started]] guide.
+* '''Enhanced Logistics and Supply Chains''' – Challenging logistics that require careful planning for smooth production. Explore our [[Logistics]] page.
+
+== Getting Started ==
+If you’re new to SRM, check out these guides to kickstart your factory:
+# '''[[Resource Nodes]]''' – Learn about new nodes and the materials you can extract.
+# '''[[Production Chains]]''' – Master the key production flows and outputs.
+# '''[[Crafting Essentials]]''' – Breakdown of crafting basics and essential items.
+# '''[[First Steps]]''' – Guide for optimal starts and factory layouts.
+# '''[[Troubleshooting]]''' – Quick fixes for common issues to keep your factory growing.
+# '''[[FAQ]]''' – Covering mod integration, troubleshooting, and tips for effective setups.
+
+== Resources ==
+* '''[[Raw Materials]]''' – Details on each raw material: locations, extraction methods, and applications.
+* '''[[Refined Materials]]''' – Information on refined materials and their industrial uses.
+* '''[[Advanced Recipes]]''' – Complex recipes for optimized efficiency.
+
+== Production Mechanics ==
+* '''[[Logistics]]''' – Tips for managing supply chains, transport, and storage.
+* '''[[Automation]]''' – Insights into automated setups to maximize output.
+* '''[[Optimization Tips]]''' – Best practices to reduce bottlenecks and improve throughput.
+
+== What’s New ==
+<gallery mode="slideshow">
+File:NewFeature1.png|Latest feature update: Brine Desalination and Magnesium Extraction
+File:NewFeature2.png|New Tier System enhancements with high-grade metals and custom alloys
+</gallery>
+
+== Quick Tips ==
+{{Quote box
+|quote  = ''"For the best start, focus on Limestone and Iron nodes; their versatility will build a strong foundation for your factory."'' 
+|source = Community Tip
+}}
+
+== Update Log ==
+See all updates, upcoming features, and patch notes on our [[Update Log]] page.
+
+
+== Navigation ==
+{| class="wikitable" style="width:100%; text-align:center;"
+|+ ''''''
+|-
+! colspan="4" | Resources
+|-
+| style="width:25%;" | '''Raw Resources'''
+| style="width:25%;" | [[Iron Ore]] {{·}} [[Copper Ore]] {{·}} [[Limestone]] {{·}} [[Coal]] {{·}} [[Water]] ([[Packaged Water|Packaged]]) {{·}} [[Crude Oil]] ([[Packaged Oil|Packaged]]) {{·}} [[Caterium Ore]] {{·}} [[Bauxite]] {{·}} [[Raw Quartz]] {{·}} [[Sulfur]] {{·}} [[Uranium]] {{·}} [[Nitrogen Gas]] ([[Packaged Nitrogen Gas|Packaged]]) {{·}} [[SAM]]
+|-
+| style="width:25%;" | '''Flora and Fauna'''
+| [[Leaves]] {{·}} [[Wood]] {{·}} [[Mycelia]] {{·}} [[Alien Remains]] ([[Hog Remains|Hog]], [[Spitter Remains|Spitter]], [[Stinger Remains|Stinger]], [[Hatcher Remains|Hatcher]]) {{·}} [[Power Slug]] ([[Blue Power Slug|Blue]], [[Yellow Power Slug|Yellow]], [[Purple Power Slug|Purple]])
+|-
+| style="width:25%;" | '''Healing Items'''
+| [[Beryl Nut]] {{·}} [[Paleberry]] {{·}} [[Bacon Agaric]] {{·}} [[Medicinal Inhaler]]
+|-
+| style="width:25%;" | '''Special'''
+| [[FICSIT Coupon]] {{·}} [[Hard Drive]] {{·}} [[Mercer Sphere]] {{·}} [[Somersloop]]
+|-
+! colspan="4" | Components by Tier
+|-
+| '''Tier 0'''
+| [[Iron Ingot]] {{·}} [[Iron Plate]] {{·}} [[Iron Rod]] {{·}} [[Copper Ingot]] {{·}} [[Wire]] {{·}} [[Cable]] {{·}} [[Concrete]] {{·}} [[Screw]] {{·}} [[Reinforced Iron Plate]] {{·}} [[Biomass]] (Leaves, Wood)
+|-
+| '''Tier 2'''
+| [[Copper Sheet]] {{·}} [[Rotor]] {{·}} [[Modular Frame]] {{·}} [[Smart Plating]] {{·}} [[Solid Biofuel]]
+|-
+| '''Tier 3'''
+| [[Steel Ingot]] {{·}} [[Steel Beam]] {{·}} [[Steel Pipe]] {{·}} [[Versatile Framework]]
+|-
+| '''Tier 4'''
+| [[Encased Industrial Beam]] {{·}} [[Stator]] {{·}} [[Motor]] {{·}} [[Automated Wiring]]
+|-
+| '''Tier 5'''
+| [[Plastic]] {{·}} [[Rubber]] {{·}} [[Polymer Resin]] {{·}} [[Petroleum Coke]] {{·}} [[Circuit Board]] {{·}} [[Fuel]] ([[Packaged Fuel|Packaged]]) {{·}} [[Heavy Oil Residue]] ([[Packaged Heavy Oil Residue|Packaged]]) {{·}} [[Liquid Biofuel]] ([[Packaged Liquid Biofuel|Packaged]]) {{·}} [[Empty Canister]]
+|-
+| '''Tier 6'''
+| [[Computer]] {{·}} [[Heavy Modular Frame]] {{·}} [[Modular Engine]] {{·}} [[Adaptive Control Unit]]
+|-
+| '''Tier 7'''
+| [[Alumina Solution]] ([[Packaged Alumina Solution|Packaged]]) {{·}} [[Aluminum Scrap]] {{·}} [[Aluminum Ingot]] {{·}} [[Alclad Aluminum Sheet]] {{·}} [[Aluminum Casing]] {{·}} [[Radio Control Unit]] {{·}} [[Sulfuric Acid]] ([[Packaged Sulfuric Acid|Packaged]]) {{·}} [[Battery]] {{·}} [[Supercomputer]] {{·}} [[Assembly Director System]]
+|-
+| '''Tier 8'''
+| [[Encased Uranium Cell]] {{·}} [[Electromagnetic Control Rod]] {{·}} [[Uranium Fuel Rod]] {{·}} [[Uranium Waste]] {{·}} [[Magnetic Field Generator]] {{·}} [[Empty Fluid Tank]] {{·}} [[Heat Sink]] {{·}} [[Cooling System]] {{·}} [[Fused Modular Frame]] {{·}} [[Turbo Motor]] {{·}} [[Thermal Propulsion Rocket]] {{·}} [[Nitric Acid]] ([[Packaged Nitric Acid|Packaged]]) {{·}} [[Non-Fissile Uranium]] {{·}} [[Plutonium Pellet]] {{·}} [[Encased Plutonium Cell]] {{·}} [[Plutonium Fuel Rod]] {{·}} [[Plutonium Waste]] {{·}} [[Copper Powder]] {{·}} [[Pressure Conversion Cube]] {{·}} [[Nuclear Pasta]]
+|-
+| '''Tier 9'''
+| [[Diamonds]] {{·}} [[Time Crystal]] {{·}} [[Ficsite Ingot]] {{·}} [[Ficsite Trigon]] {{·}} [[Biochemical Sculptor]] {{·}} [[Excited Photonic Matter]] {{·}} [[Dark Matter Residue]] {{·}} [[Dark Matter Crystal]] {{·}} [[Superposition Oscillator]] {{·}} [[Neural-Quantum Processor]] {{·}} [[AI Expansion Server]] {{·}} [[Singularity Cell]] {{·}} [[Ballistic Warp Drive]] {{·}} [[Ficsonium]] {{·}} [[Ficsonium Fuel Rod]]
+|-
+| '''MAM Items'''
+| [[Power Shard]] {{·}} [[Alien Protein]] {{·}} [[Alien DNA Capsule]] {{·}} [[Biomass]] (Alien Protein, Mycelia) {{·}} [[Fabric]] {{·}} [[Caterium Ingot]] {{·}} [[Quickwire]] {{·}} [[AI Limiter]] {{·}} [[High-Speed Connector]] {{·}} [[Quartz Crystal]] {{·}} [[Silica]] {{·}} [[Crystal Oscillator]] {{·}} [[Dissolved Silica]] {{·}} [[Black Powder]] {{·}} [[Compacted Coal]] {{·}} [[Turbofuel]] ([[Packaged Turbofuel|Packaged]]) {{·}} [[Smokeless Powder]] {{·}} [[Rocket Fuel]] ([[Packaged Rocket Fuel|Packaged]]) {{·}} [[Ionized Fuel]] ([[Packaged Ionized Fuel|Packaged]]) {{·}} [[Reanimated SAM]] {{·}} [[SAM Fluctuator]] {{·}} [[Alien Power Matrix]]
+|-
+! colspan="4" | Equipment
+|-
+| '''Milestones'''
+| [[Xeno-Zapper]] {{·}} [[Portable Miner]] {{·}} [[Object Scanner]] {{·}} [[Chainsaw]] {{·}} [[Xeno-Basher]] {{·}} [[Jetpack]] {{·}} [[Hoverpack]] {{·}} [[Gas Mask]] ([[Gas Filter]]) {{·}} [[Hazmat Suit]] ([[Iodine-Infused Filter]])
+|-
+| '''MAM Items'''
+| [[Blade Runners]] {{·}} [[Parachute]] {{·}} [[Medicinal Inhaler]] {{·}} [[Rebar Gun]] ([[Iron Rebar]], [[Stun Rebar]], [[Shatter Rebar]], [[Explosive Rebar]]) {{·}} [[Zipline]] {{·}} [[Gas Mask]] ([[Gas Filter]]) {{·}} [[Nobelisk Detonator]] ([[Nobelisk]], [[Gas Nobelisk]], [[Pulse Nobelisk]], [[Cluster Nobelisk]], [[Nuke Nobelisk]]) {{·}} [[Rifle]] ([[Rifle Ammo|Ammo]], [[Homing Rifle Ammo|Homing Ammo]], [[Turbo Rifle Ammo|Turbo Ammo]])
+|-
+| '''AWESOME Shop'''
+| [[Boom Box]] {{·}} [[Cup]] ([[Employee of the Planet' Cup|Employee of the Planet]]) {{·}} [[Factory Cart]] ([[Golden Factory Cart|Golden]]) {{·}} [[Statues|image=Golden Nut.png]]
+|}
+<noinclude>
+[[Category:Navigation templates]]
+</noinclude>
+
+

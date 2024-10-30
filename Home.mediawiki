@@ -1,7 +1,7 @@
 __NOTOC__
 
 = Welcome to ''Satisfactory: Real Machination'' =
-''“We shape our tools, and thereafter our tools shape us.” – Marshall McLuhan''
+'' “We shape our tools, and thereafter our tools shape us.” – Marshall McLuhan ''
 
 == About the Mod ==
 ''Satisfactory: Real Machination'' (SRM) is a complete overhaul of ''Satisfactory'', designed to bring more realistic industrial processes into the game while staying true to the original game’s philosophy. Here, you'll find detailed information on all resources, production lines, and mechanics unique to SRM, helping you master complex systems and optimize your factory.

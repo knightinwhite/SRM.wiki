@@ -29,20 +29,19 @@
 
 ** Production Tips
    - *Optimize Mining*: Ensure miners on Limestone Nodes are equipped with Power Shards to increase output, especially if demand for concrete is high.
-   - *Processing Layout*: Arrange Crushers and Constructors close to Limestone Nodes to minimize transport time.
-   - *Upgrade Efficiency*: Use Conveyor Belts and Storage Containers to handle surplus limestone, sand, and gravel to avoid production bottlenecks.
-   - *Consider Alternate Recipes*: If you unlock alternate recipes for reinforced concrete or silica, weigh their benefits to decide the best chain for your needs.
+   - *Processing Layout*: Arrange Furnaces and Assemblers close to Limestone Nodes to minimize transport time.
+   - *Upgrade Efficiency*: Use Storage Containers, Dimensional Depos and  AWESOME Sinks to handle surplus products and byproducts to avoid production bottlenecks.
 
 ** Starter Production Chain Layout
    This layout will help guide you in setting up an efficient limestone production line in the beggining:
 
-   *Step 1*: Place a Miner on a Limestone Node, note you don't get only Limestone, but Gravel and Sand as well - they'll need to be processed or discarded somehow.
-   *Step 2*: With a Spliter, split Limestone, Sand and Gravel.
-   *Step 3*: Use Sand and Gravel in a Constructor to produce Aggregate. Also bring Limestone to a Furnace to procude Lime.
-   *Step 4*: The Furnaces produces Carbon Dioxide in the process, in the beggining the best to do with it is discard in a AWESOME Sink.
-   *Step 5*: Bring Lime to another Furnace to procuce Cement.
-   *Step 6*: Remember to discard Carbon Dioxide of this furnace as well.
-   *Step 4*: Combine Aggregate with Cement to produce concrete in a Assembler. For start you don't have to think in other kinds of concrete.
+-    *Step 1*: Place a Miner on a Limestone Node, note you don't get only Limestone, but Gravel and Sand as well - they'll need to be processed or discarded somehow.
+-    *Step 2*: With a Spliter, split Limestone, Sand and Gravel.
+-    *Step 3*: Use Sand and Gravel in a Constructor to produce Aggregate. Also bring Limestone to a Furnace to procude Lime.
+-    *Step 4*: The Furnaces produces Carbon Dioxide in the process, in the beggining the best to do with it is discard in a AWESOME Sink.
+-    *Step 5*: Bring Lime to another Furnace to procuce Cement.
+-    *Step 6*: Remember to discard Carbon Dioxide of this furnace as well.
+-    *Step 4*: Combine Aggregate with Cement to produce concrete in a Assembler. For start you don't have to think in other kinds of concrete.
 
 ** Conclusion
    Mastering the limestone production chain is essential for building a stable foundation in your factory. With efficient processing and resource management, limestone can support both basic construction needs and advanced manufacturing processes.

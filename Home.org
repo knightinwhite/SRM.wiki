@@ -7,17 +7,17 @@
   =Satisfactory: Real Machination= (SRM) is a complete overhaul of =Satisfactory=, designed to bring more realistic industrial processes into the game while staying true to the original game’s philosophy. Here, you'll find detailed information on all resources, production lines, and mechanics unique to SRM, helping you master complex systems and optimize your factory.
 
 * Why You’ll Love =Real Machination=
-  - *12 Entirely New Raw Materials* – Expands resource diversity with added realism. See the full list in our [[Raw_Materials][Raw Materials]] section.
-  - *Realistic Production Chains* – Refined recipes and production flows inspired by real-life industrial processes, balanced for gameplay. Learn more in [[Production_Chains][Production Chains]].
+  - *12 Entirely New Raw Materials* – Expands resource diversity with added realism. See the full list in our [[Raw-Materials][Raw Materials]] section.
+  - *Realistic Production Chains* – Refined recipes and production flows inspired by real-life industrial processes, balanced for gameplay. Learn more in [[Production-Chains][Production Chains]].
   - *Integrated In-Game Tutorials* – Gameplay tutorials to help new players master core mechanics. Visit our [[Getting_Started][Getting Started]] guide.
   - *Enhanced Logistics and Supply Chains* – Challenging logistics that require careful planning for smooth production. Explore our [[Logistics][Logistics]] page.
 
 * Getting Started
   If you’re new to SRM, check out these guides to kickstart your factory:
-  1. [[Resource_Nodes][Resource Nodes]] – Learn about new nodes and the materials you can extract.
-  2. [[Production_Chains][Production Chains]] – Master the key production flows and outputs.
-  3. [[Crafting_Essentials][Crafting Essentials]] – Breakdown of crafting basics and essential items.
-  4. [[First_Steps][First Steps]] – Guide for optimal starts and factory layouts.
+  1. [[Resource-Nodes][Resource Nodes]] – Learn about new nodes and the materials you can extract.
+  2. [[Production-Chains][Production Chains]] – Master the key production flows and outputs.
+  3. [[Crafting-Essentials][Crafting Essentials]] – Breakdown of crafting basics and essential items.
+  4. [[First-Steps][First Steps]] – Guide for optimal starts and factory layouts.
   5. [[Troubleshooting][Troubleshooting]] – Quick fixes for common issues to keep your factory growing.
   6. [[FAQ][FAQ]] – Covering mod integration, troubleshooting, and tips for effective setups.
 

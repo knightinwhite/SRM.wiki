@@ -1,4 +1,3 @@
-* Iron Production Chain
    This page covers the basic iron production chain, from extraction to final products, with tips on how to maximize efficiency and output.
 
 ** Overview

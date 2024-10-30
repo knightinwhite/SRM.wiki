@@ -1,0 +1,63 @@
+#+OPTIONS: toc:nil
+
+* Welcome to /Satisfactory: Real Machination/
+/“We shape our tools, and thereafter our tools shape us.”/ – Marshall McLuhan
+
+* About the Mod
+  =Satisfactory: Real Machination= (SRM) is a complete overhaul of =Satisfactory=, designed to bring more realistic industrial processes into the game while staying true to the original game’s philosophy. Here, you'll find detailed information on all resources, production lines, and mechanics unique to SRM, helping you master complex systems and optimize your factory.
+
+* Why You’ll Love =Real Machination=
+  - *12 Entirely New Raw Materials* – Expands resource diversity with added realism. See the full list in our [[Raw_Materials][Raw Materials]] section.
+  - *Realistic Production Chains* – Refined recipes and production flows inspired by real-life industrial processes, balanced for gameplay. Learn more in [[Production_Chains][Production Chains]].
+  - *Integrated In-Game Tutorials* – Gameplay tutorials to help new players master core mechanics. Visit our [[Getting_Started][Getting Started]] guide.
+  - *Enhanced Logistics and Supply Chains* – Challenging logistics that require careful planning for smooth production. Explore our [[Logistics][Logistics]] page.
+
+* Getting Started
+  If you’re new to SRM, check out these guides to kickstart your factory:
+  1. [[Resource_Nodes][Resource Nodes]] – Learn about new nodes and the materials you can extract.
+  2. [[Production_Chains][Production Chains]] – Master the key production flows and outputs.
+  3. [[Crafting_Essentials][Crafting Essentials]] – Breakdown of crafting basics and essential items.
+  4. [[First_Steps][First Steps]] – Guide for optimal starts and factory layouts.
+  5. [[Troubleshooting][Troubleshooting]] – Quick fixes for common issues to keep your factory growing.
+  6. [[FAQ][FAQ]] – Covering mod integration, troubleshooting, and tips for effective setups.
+
+* Resources
+  - [[Raw_Materials][Raw Materials]] – Details on each raw material: locations, extraction methods, and applications.
+  - [[Refined_Materials][Refined Materials]] – Information on refined materials and their industrial uses.
+  - [[Advanced_Recipes][Advanced Recipes]] – Complex recipes for optimized efficiency.
+
+* Production Mechanics
+  - [[Logistics][Logistics]] – Tips for managing supply chains, transport, and storage.
+  - [[Automation][Automation]] – Insights into automated setups to maximize output.
+  - [[Optimization_Tips][Optimization Tips]] – Best practices to reduce bottlenecks and improve throughput.
+
+* Update Log
+  See all updates, upcoming features, and patch notes on our [[Update_Log][Update Log]] page.
+
+* Navigation
+  #+ATTR_HTML: :style "width: 25%; text-align: center;"
+  #+CAPTION: Resources
+  |              |    *Resources*                                |
+  |-------------------------+----------------------------------------------|
+  | *Raw Resources*         | [[Iron_Ore][Iron Ore]] · [[Copper_Ore][Copper Ore]] · [[Limestone][Limestone]] · [[Coal][Coal]] · [[Water][Water]] ([[Packaged_Water][Packaged]]) · [[Crude_Oil][Crude Oil]] ([[Packaged_Oil][Packaged]]) · [[Caterium_Ore][Caterium Ore]] · [[Bauxite][Bauxite]] · [[Raw_Quartz][Raw Quartz]] · [[Sulfur][Sulfur]] · [[Uranium][Uranium]] · [[Nitrogen_Gas][Nitrogen Gas]] ([[Packaged_Nitrogen_Gas][Packaged]]) · [[SAM][SAM]] |
+  | *Flora and Fauna*       | [[Leaves][Leaves]] · [[Wood][Wood]] · [[Mycelia][Mycelia]] · [[Alien_Remains][Alien Remains]] ([[Hog_Remains][Hog]] · [[Spitter_Remains][Spitter]] · [[Stinger_Remains][Stinger]] · [[Hatcher_Remains][Hatcher]]) · [[Power_Slug][Power Slug]] ([[Blue_Power_Slug][Blue]] · [[Yellow_Power_Slug][Yellow]] · [[Purple_Power_Slug][Purple]]) |
+  | *Healing Items*         | [[Beryl_Nut][Beryl Nut]] · [[Paleberry][Paleberry]] · [[Bacon_Agaric][Bacon Agaric]] · [[Medicinal_Inhaler][Medicinal Inhaler]] |
+  | *Special*               | [[FICSIT_Coupon][FICSIT Coupon]] · [[Hard_Drive][Hard Drive]] · [[Mercer_Sphere][Mercer Sphere]] · [[Somersloop][Somersloop]] |
+
+  #+ATTR_HTML: :style "width: 25%; text-align: center;"
+  #+CAPTION: Components by Tier
+  |              |    *Components by Tier*                                |
+  |-------------------------+----------------------------------------------|
+  | *Tier 0*                | [[Iron_Ingot][Iron Ingot]] · [[Iron_Plate][Iron Plate]] · [[Iron_Rod][Iron Rod]] · [[Copper_Ingot][Copper Ingot]] · [[Wire][Wire]] · [[Cable][Cable]] · [[Concrete][Concrete]] · [[Screw][Screw]] · [[Reinforced_Iron_Plate][Reinforced Iron Plate]] · [[Biomass][Biomass]] (Leaves, Wood) |
+  | *Tier 2*                | [[Copper_Sheet][Copper Sheet]] · [[Rotor][Rotor]] · [[Modular_Frame][Modular Frame]] · [[Smart_Platting][Smart Plating]] · [[Solid_Biofuel][Solid Biofuel]] |
+  | *Tier 3*                | [[Steel_Ingot][Steel Ingot]] · [[Steel_Beam][Steel Beam]] · [[Steel_Pipe][Steel Pipe]] · [[Versatile_Framework][Versatile Framework]] |
+  | *Tier 4*                | [[Encased_Industrial_Beam][Encased Industrial Beam]] · [[Stator][Stator]] · [[Motor][Motor]] · [[Automated_Wiring][Automated Wiring]] |
+  | *Tier 5*                | [[Plastic][Plastic]] · [[Rubber][Rubber]] · [[Polymer_Resin][Polymer Resin]] · [[Petroleum_Coke][Petroleum Coke]] · [[Circuit_Board][Circuit Board]] · [[Fuel][Fuel]] ([[Packaged_Fuel][Packaged]]) · [[Heavy_Oil_Residue][Heavy Oil Residue]] ([[Packaged_Heavy_Oil_Residue][Packaged]]) · [[Liquid_Biofuel][Liquid Biofuel]] ([[Packaged_Liquid_Biofuel][Packaged]]) · [[Empty_Canister][Empty Canister]] |
+  | *Tier 6*                | [[Computer][Computer]] · [[Heavy_Modular_Frame][Heavy Modular Frame]] · [[Modular_Engine][Modular Engine]] · [[Adaptive_Control_Unit][Adaptive Control Unit]] |
+  | *Tier 7*                | [[Alumina_Solution][Alumina Solution]] ([[Packaged_Alumina_Solution][Packaged]]) · [[Aluminum_Scrap][Aluminum Scrap]] · [[Aluminum_Ingot][Aluminum Ingot]] · [[Alclad_Aluminum_Sheet][Alclad Aluminum Sheet]] · [[Aluminum_Casing][Aluminum Casing]] · [[Radio_Control_Unit][Radio Control Unit]] · [[Sulfuric_Acid][Sulfuric Acid]] ([[Packaged_Sulfuric_Acid][Packaged]]) · [[Battery][Battery]] · [[Supercomputer][Supercomputer]] · [[Assembly_Director_System][Assembly Director System]] |
+  | *Tier 8*                | [[Encased_Uranium_Cell][Encased Uranium Cell]] · [[Electromagnetic_Control_Rod][Electromagnetic Control Rod]] · [[Uranium_Fuel_Rod][Uranium Fuel Rod]] · [[Uranium_Waste][Uranium Waste]] · [[Magnetic_Field_Generator][Magnetic Field Generator]] · [[Empty_Fluid_Tank][Empty Fluid Tank]] · [[Heat_Sink][Heat Sink]] · [[Cooling_System][Cooling System]] · [[Fused_Modular_Frame][Fused Modular Frame]] · [[Turbo_Motor][Turbo Motor]] · [[Thermal_Propulsion_Rocket][Thermal Propulsion Rocket]] · [[Nitric_Acid][Nitric Acid]] ([[Packaged_Nitric_Acid][Packaged]]) · [[Non_Fissile_Uranium][Non-Fissile Uranium]] · [[Plutonium_Pellet][Plutonium Pellet]] · [[Encased_Plutonium_Cell][Encased Plutonium Cell]] · [[Plutonium_Fuel_Rod][Plutonium Fuel Rod]] · [[Plutonium_Waste][Plutonium Waste]] · [[Copper_Powder][Copper Powder]] · [[Pressure_Conversion_Cube][Pressure Conversion Cube]] · [[Nuclear_Pasta][Nuclear Pasta]] |
+  | *MAM Items*             | [[Power_Shard][Power Shard]] · [[Alien_Protein][Alien Protein]] · [[Alien_DNA_Capsule][Alien DNA Capsule]] · [[Biomass][Biomass]] (Alien Protein, Mycelia) · [[Fabric][Fabric]] · [[Caterium_Ingot][Caterium Ingot]] · [[Quickwire][Quickwire]] · [[AI_Limiter][AI Limiter]] · [[High_Speed_Connector][High-Speed Connector]] · [[Quartz_Crystal][Quartz Crystal]] · [[Silica][Silica]] · [[Crystal_Oscillator][Crystal Oscillator]] · [[Dissolved_Silica][Dissolved Silica]] · [[Black_Powder][Black Powder]] · [[Compacted_Coal][Compacted Coal]] · [[Turbofuel][Turbofuel]] ([[Packaged_Turbofuel][Packaged]]) · [[Smokeless_Powder][Smokeless Powder]] · [[Rocket_Fuel][Rocket Fuel]] ([[Packaged_Rocket_Fuel][Packaged]]) · [[Ionized_Fuel][Ionized Fuel]] ([[Packaged_Ionized_Fuel][Packaged]]) · [[Reanimated_SAM][Reanimated SAM]] · [[SAM_Fluctuator][SAM Fluctuator]] · [[Alien_Power_Matrix][Alien Power Matrix]] |
+  | *Equipment*             |                                    |
+  | *Milestones*            | [[Xeno_Zapper][Xeno-Zapper]] · [[Portable_Miner][Portable Miner]] · [[Object_Scanner][Object Scanner]] · [[Chainsaw][Chainsaw]] · [[Xeno_Basher][Xeno-Basher]] · [[Jetpack][Jetpack]] · [[Hoverpack][Hoverpack]] · [[Gas_Mask][Gas Mask]] ([[Gas_Filter][Gas Filter]]) · [[Hazmat_Suit][Hazmat Suit]] ([[Iodine_Infused_Filter][Iodine-Infused Filter]]) |
+  | *AWESOME Shop*          | [[Boom_Box][Boom Box]] · [[Cup][Cup]] ([[Employee_of_the_Planet_Cup][Employee of the Planet]]) · [[Factory_Cart][Factory Cart]] ([[Golden_Factory_Cart][Golden]]) · [[Statues][Statues]] |
+  |

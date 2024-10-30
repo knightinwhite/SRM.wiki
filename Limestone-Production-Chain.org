@@ -41,7 +41,7 @@
 -    *Step 4*: The Furnaces produces Carbon Dioxide in the process, in the beggining the best to do with it is discard in a AWESOME Sink.
 -    *Step 5*: Bring Lime to another Furnace to procuce Cement.
 -    *Step 6*: Remember to discard Carbon Dioxide of this furnace as well.
--    *Step 4*: Combine Aggregate with Cement to produce concrete in a Assembler. For start you don't have to think in other kinds of concrete.
+-    *Step 7*: Combine Aggregate with Cement to produce concrete in a Assembler. For start you don't have to think in other kinds of concrete.
 
 ** Conclusion
    Mastering the limestone production chain is essential for building a stable foundation in your factory. With efficient processing and resource management, limestone can support both basic construction needs and advanced manufacturing processes.

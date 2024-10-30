@@ -20,7 +20,7 @@ This mod is a complete overhaul of *Satisfactory*, designed to bring more realis
 ## Getting Started
 
 If you’re new to *Real Machination*, check out these beginner guides to kickstart your factory:
-1. **[Resource Nodes](Resource Nodes)** – Learn about new resource nodes and the materials you can extract from them.
+1. **[Resource Nodes](Resource-Nodes)** – Learn about new resource nodes and the materials you can extract from them.
 2. **[Production Chains](Production Chains)** – Master the key production flows and their outputs.
 3. **[Crafting Essentials](Crafting Essentials)** – A breakdown of crafting basics and essential items.
 

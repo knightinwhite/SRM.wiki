@@ -21,16 +21,16 @@ This mod is a complete overhaul of *Satisfactory*, designed to bring more realis
 
 If you’re new to *Real Machination*, check out these beginner guides to kickstart your factory:
 1. **[Resource Nodes](Resource-Nodes)** – Learn about new resource nodes and the materials you can extract from them.
-2. **[Production Chains](Production Chains)** – Master the key production flows and their outputs.
-3. **[Crafting Essentials](Crafting Essentials)** – A breakdown of crafting basics and essential items.
+2. **[Production Chains](Production-Chains)** – Master the key production flows and their outputs.
+3. **[Crafting Essentials](Crafting-Essentials)** – A breakdown of crafting basics and essential items.
 
 ---
 
 ## Resources
 
-- **[Raw Materials](Raw Materials)** – Details on each raw material: where to find it, how to extract it, and what you can make with it.
-- **[Refined Materials](Refined Materials)** – Information on refined materials and their industrial applications.
-- **[Advanced Recipes](Advanced Recipes)** – Complex recipes and production methods for optimized efficiency.
+- **[Raw Materials](Raw-Materials)** – Details on each raw material: where to find it, how to extract it, and what you can make with it.
+- **[Refined Materials](Refined-Materials)** – Information on refined materials and their industrial applications.
+- **[Advanced Recipes](Advanced-Recipes)** – Complex recipes and production methods for optimized efficiency.
 
 ---
 
@@ -38,7 +38,7 @@ If you’re new to *Real Machination*, check out these beginner guides to kickst
 
 - **[Logistics](Logistics)** – Tips for managing supply chains, transportation, and storage.
 - **[Automation](Automation)** – Insights into automated production setups to maximize output.
-- **[Optimization Tips](Optimization Tips)** – Best practices to reduce bottlenecks and improve throughput.
+- **[Optimization Tips](Optimization-Tips)** – Best practices to reduce bottlenecks and improve throughput.
 
 ---
 

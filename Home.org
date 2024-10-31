@@ -9,8 +9,9 @@
 * Why You’ll Love =Real Machination=
   - *12 Entirely New Raw Materials* – Expands resource diversity with added realism. See the full list in our [[Raw-Materials][Raw Materials]] section.
   - *Realistic Production Chains* – Refined recipes and production flows inspired by real-life industrial processes, balanced for gameplay. Learn more in [[Production-Chains][Production Chains]].
-  - *Integrated In-Game Tutorials* – Gameplay tutorials to help new players master core mechanics. Visit our [[Getting_Started][Getting Started]] guide.
-  - *Enhanced Logistics and Supply Chains* – Challenging logistics that require careful planning for smooth production. Explore our [[Logistics][Logistics]] page.
+  - *Totally New ADA* - New personality, new lines, new easter eggs.
+  - *Integrated In-Game Tutorials* – Gameplay tutorials via ADA to help new players master core mechanics.
+  - *Enhanced Logistics and Supply Chains* – Challenging logistics that require careful planning for smooth production.
 
 * Getting Started
   If you’re new to SRM, check out these guides to kickstart your factory:

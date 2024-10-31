@@ -15,12 +15,9 @@
 
 * Getting Started
   If you’re new to SRM, check out these guides to kickstart your factory:
-  1. [[Resource-Nodes][Resource Nodes]] – Learn about new nodes and the materials you can extract.
-  2. [[Production-Chains][Production Chains]] – Master the key production flows and outputs.
-  3. [[Crafting-Essentials][Crafting Essentials]] – Breakdown of crafting basics and essential items.
-  4. [[First-Steps][First Steps]] – Guide for optimal starts and factory layouts.
-  5. [[Troubleshooting][Troubleshooting]] – Quick fixes for common issues to keep your factory growing.
-  6. [[FAQ][FAQ]] – Covering mod integration, troubleshooting, and tips for effective setups.
+  - [[Resource-Nodes][Resource Nodes]] – Learn about new nodes and the materials you can extract.
+  - [[Production-Chains][Production Chains]] – Master the key production flows and outputs.
+  - [[FAQ][FAQ]] – Covering mod integration, troubleshooting, and tips for effective setups.
 
 * Resources
   - [[Raw_Materials][Raw Materials]] – Details on each raw material: locations, extraction methods, and applications.

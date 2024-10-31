@@ -1,0 +1,46 @@
+   This page provides an overview of all available resource nodes, wells, and extraction methods for resources obtained from air or sea. Each section includes the types of resources gathered and details on extraction methods.
+
+** Resource Nodes
+   Nodes are fixed resource deposits where miners can be placed to extract raw materials. Below is a list of available nodes and the resources they provide.
+
+   - *Limestone Node*: Extracts Limestone, Sand, Gravel
+   - *Iron Node*: Extracts Iron and Vanadium
+   - *Copper Node*: Extracts Copper, Cobalt, Nickel
+   - *Coal Node*: Extracts Coal, Coal Refuse, Gravel
+   - *Caterium Node*: Extracts Caterium
+   - *Granitoid Node*: Extracts Quartz, Tin, Rutile
+   - *Sulfuroid Node*: Extracts Sulfur, Zinc, Lead
+   - *Bauxite Node*: Extracts Bauxite and Aluminum
+   - *Uranium Node*: Extracts Uranium
+   - *SAM Node*: Extracts SAM (Strange Alien Matter)
+
+** Resource Wells
+   Wells provide continuous access to liquid resources that can be extracted using pressurizers and well extractors. Wells are suited for resources that naturally occur in liquid form or are easily extracted from aqueous sources.
+
+   - *Water Wells*: Extracts Water
+   - *Oil Wells*: Extracts Crude Oil and Natural Gas
+   - *Nitrogen Wells*: Extracts Nitrogen Gas
+
+** Atmospheric and Marine Extraction
+   Some resources are collected directly from the air or sea, bypassing the need for traditional mining. Extractors placed in the appropriate locations gather these resources continuously.
+
+   - *Air Extractor*:
+     - Extracts Oxygen and Nitrogen
+
+   - *Water Extractor*:
+     - Extracts Brine from Sea of Massage-2 (AB)b
+       - Byproducts: None
+
+** Extraction Methods and Equipment
+   - *Miners*: Place on resource nodes to automatically harvest raw materials.
+   - *Well Pressurizers and Extractors*: Essential for continuous extraction of fluid resources from wells.
+   - *Air and Water Extractors*: Used for collecting resources from air and marine locations without nodes.
+
+** Usage Tips
+   - *Managing Unwanted Resources*: For resources that you don’t currently need, use *AWESOME Sinks* to dispose of excess material, freeing up storage space and streamlining your production flow. Set up separate containers for unwanted byproducts to simplify disposal, avoiding clogging production lines.
+   - Equip miners with *Power Shards* to increase yield on high-demand resources like Iron, Copper, and Coal.
+   - *Regularly scan* for nearby nodes to maximize resource collection efficiency.
+
+---
+
+**Happy Mining!**

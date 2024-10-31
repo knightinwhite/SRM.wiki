@@ -10,9 +10,9 @@
 ** Primary Oil Processing
    Once crude oil is extracted, it undergoes distillation to produce refined fractions suitable for fuel, chemical, and industrial applications.
 
-   | *Products*               | *Facility*          | *Other Ingredients* | *Byproducts*            | *Description*                                               | *Uses*                                                     |
+   | *Products*               | *Facility*          | *Byproducts*            | *Description*                                               | *Uses*                                                     |
    |--------------------------+---------------------+----------------------+--------------------------+-------------------------------------------------------------+------------------------------------------------------------|
-   | Naphtha, Fuel Oil, Bitumen | Refinery          | Crude Oil           | None                     | Fractional distillation of crude oil yields light, middle, and heavy distillates. | Used as feedstock for petrochemicals, fuel blending, and industrial applications.    |
+   | Naphtha, Fuel Oil, Bitumen | Refinery          | None                     | Fractional distillation of crude oil yields light, middle, and heavy distillates. | Used as feedstock for petrochemicals, fuel blending, and industrial applications.    |
 
 ** Fuel Processing
    High-efficiency synthetic fuels and intermediates derived from oil distillates and intermediates.

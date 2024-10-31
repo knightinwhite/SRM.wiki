@@ -1,11 +1,10 @@
-** Overview
    This page covers the complete oil production chain, from extraction to advanced refined products, with strategies for optimizing efficiency and resource management.
 
    Oil is a critical resource used in energy production, advanced fuel creation, and as a feedstock for various chemical and plastic products. Proper extraction and refining of oil enable a wide range of applications, from power generation to specialty materials.
 
 ** Oil Extraction
    - *Node Type*: Oil Node
-   - *Extraction Method*: Requires an Oil Extractor placed on an Oil Node to pump crude oil directly from the source.
+   - *Extraction Method*: Requires an Oil Extractor placed on an Oil Node to pump crude oil directly from the source or a Well Pressuriser and Well Extractors in a Oil Well.
    - *Byproducts*: Potential trace extraction of **natural gas**.
 
 ** Primary Oil Processing
@@ -14,7 +13,6 @@
    | *Products*               | *Facility*          | *Other Ingredients* | *Byproducts*            | *Description*                                               | *Uses*                                                     |
    |--------------------------+---------------------+----------------------+--------------------------+-------------------------------------------------------------+------------------------------------------------------------|
    | Naphtha, Fuel Oil, Bitumen | Refinery          | Crude Oil           | None                     | Fractional distillation of crude oil yields light, middle, and heavy distillates. | Used as feedstock for petrochemicals, fuel blending, and industrial applications.    |
-   | Crude Benzene            | Refinery           | Naphtha             | None                     | Naphtha undergoes catalytic reforming to yield crude benzene, an aromatic hydrocarbon mixture.      | Base for producing pure benzene and other chemicals.        |
 
 ** Fuel Processing
    High-efficiency synthetic fuels and intermediates derived from oil distillates and intermediates.
@@ -35,6 +33,7 @@
    | *Product*         | *Facility*         | *Ingredients*                 | *Byproducts*            | *Description*                                               | *Uses*                                                     |
    |-------------------+--------------------+-------------------------------+--------------------------+-------------------------------------------------------------+------------------------------------------------------------|
    | Propylene         | Chemical Plant     | Naphtha, Steam                | Ethylene, Butadiene     | Naphtha is steam-cracked to produce Propylene, Ethylene, and Butadiene.                             | Used in plastics and synthetic fibers.                                                |
+   | Crude Benzene            | Refinery           | Naphtha             | None                     | Naphtha undergoes catalytic reforming to yield crude benzene, an aromatic hydrocarbon mixture.      | Base for producing pure benzene and other chemicals.        |
    | Benzene           | Refinery           | Crude Benzene, Sulfuric Acid  | None                     | Crude Benzene is refined to pure Benzene, a precursor for many synthetic materials.                | Used in plastics, rubbers, and as a solvent.               |
    | Acetone           | Chemical Plant     | Propylene, Catalyst           | Water                    | Propylene is processed into Acetone with a catalyst, producing Water as a byproduct.               | Used in plastics and synthetic fibers.                                                |
    | Phenol            | Chemical Plant     | Benzene, Propylene            | Acetone                  | Benzene and Propylene are processed in the Cumene process to produce Phenol and Acetone.           | Used in plastics, resins, and as a precursor for Bisphenol-A. |
@@ -57,7 +56,7 @@
    | *Product*         | *Facility*         | *Ingredients*                 | *Byproducts*            | *Description*                                               | *Uses*                                                     |
    |-------------------+--------------------+-------------------------------+--------------------------+-------------------------------------------------------------+------------------------------------------------------------|
    | Asphalt           | Refinery           | Bitumen                       | None                     | Bitumen from heavy distillation is processed into asphalt for construction.                         | Essential for road-building and construction.              |
-   | Aspirinic Inhaler | Chemical Plant     | Phenol, CO₂                   | None                     | Phenol is combined with CO₂ to produce a pharmaceutical inhaler, symbolizing a health product.       | Used as a consumable for health recovery.                                             |
+   | Aspirinic Inhaler | Chemical Plant     | Phenol, CO₂                   | None                     | Phenol is combined with CO₂ to produce a pharmaceutical inhaler, a consumable health product.       | Used as a consumable for health recovery.                                             |
 
 
 ** Energy Production

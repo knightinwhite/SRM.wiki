@@ -18,8 +18,8 @@
 
    | *Products*         | *Facility*          | *Other Ingredients* | *Byproducts*           | *Description*                                              | *Uses*                                                |
    |--------------------+---------------------+----------------------+------------------------+------------------------------------------------------------+-------------------------------------------------------|
-   | Magnesium, Sodium Chloride, Steam       | Desalination Plant  | Brine                  | Water                  | Brine is desalinated to yield Magnesium, Sodium Chloride, and Steam. | Used in chemical manufacturing and salt production.   |
-   | Steam, Chlorine Gas, Hydrogen, Sodium Hydroxide | Electrolyzer | Brine | None | Brine is electrolyzed to produce Steam, Chlorine Gas, Hydrogen, and Sodium Hydroxide. | Used in energy production, water treatment, and industrial applications. |
+   | Magnesium, Sodium Chloride, Steam       | Water Treatment Plant | Brine                  | Water                  | Brine is desalinated to yield Magnesium, Sodium Chloride, and Steam. | Used in chemical manufacturing and salt production.   |
+   | Steam, Chlorine Gas, Hydrogen, Sodium Hydroxide | Water Treatment Plant | Brine | None | Brine is electrolyzed to produce Steam, Chlorine Gas, Hydrogen, and Sodium Hydroxide. | Used in energy production, water treatment, and industrial applications. |
 
 ** Primary Water Processing
    Basic processing of **Steam** and **Water** for reuse or further refinement in other industrial applications.
@@ -44,11 +44,6 @@
    | Syngas            | Chemical Plant       | Naphtha, Steam, Oxygen     | CO₂, Steam             | Produced from naphtha via partial oxidation or reforming, Syngas is a versatile fuel and chemical feedstock. | Base for Methanol, hydrogen, and synthetic fuel production. |
    | Syngas            | Chemical Plant       | Fuel Oil, Steam, Oxygen    | CO₂, Steam             | A more efficient Syngas production method using Fuel Oil, producing CO₂ and steam as byproducts.     | Used as a base for Methanol and advanced fuels.            |
 
-** Other Processing
-   Some of the relevant advanced processing steps utilize **Water**, **Sulfuric Acid**, **Sodium Chloride**, **Nitrogen**, and **Hydrogen** to create critical compounds for industrial applications.
-
-   | *Product*                | *Facility*         | *Ingredients*                                     | *Byproducts*          | *Description*                                                                              | *Uses*                                                |
-   |--------------------------+--------------------+--------------------------------------------------+-----------------------+--------------------------------------------------------------------------------------------+-------------------------------------------------------|
 ** Other Processing
    Some of the relevant advanced processing steps utilize **Water** to create critical compounds for industrial applications that open new pathways in fertilizer production, explosives manufacturing, and cleaning applications.
 

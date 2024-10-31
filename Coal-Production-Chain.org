@@ -62,7 +62,7 @@
    | Propylene            | Chemical Plant   | Naphtha, Steam                | Ethylene, Butadiene     | Naphtha is steam-cracked to produce Propylene, Ethylene, and Butadiene.                             | Used in plastics and synthetic fibers.                                                |
    | Ethylbenzene         | Chemical Plant   | Benzene, Ethylene            | None                     | Benzene reacts with Ethylene to produce Ethylbenzene, a precursor for Styrene.                         | Used to produce Styrene for synthetic rubber.                                          |
    | Styrene              | Chemical Plant   | Ethylbenzene                 | Hydrogen                 | Ethylbenzene is dehydrogenated to produce Styrene, a key ingredient in synthetic rubber.               | Used in synthetic rubber and plastic production.                                       |
-   | Synthetic Rubber     | Polymerization Plant | Styrene, Butadiene          | None                     | Styrene and Butadiene are polymerized to create Synthetic Rubber (SBR), used in various industrial applications. | Used in tires, hoses, seals, and other durable products. |
+   | Rubber               | Polymerization Plant | Styrene, Butadiene          | None                     | Styrene and Butadiene are polymerized to create Synthetic Rubber (SBR), used in various industrial applications. | Used in tires, hoses, seals, and other durable products. |
 
 ** Further Processing
    Other processes including Tar refinement, construction materials, and medical applications.

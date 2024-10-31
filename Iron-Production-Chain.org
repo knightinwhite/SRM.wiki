@@ -36,14 +36,6 @@
    - *Processing Layout*: Position Furnaces and Formers near Iron Nodes to reduce transport time.
    - *Upgrade Efficiency*: Use Storage Containers, Dimensional Depos and AWESOME Sinks to handle surplus products and byproducts to avoid production bottlenecks.
 
-Step 1: Place a Miner on a Limestone Node, note you don’t get only Limestone, but Gravel and Sand as well - they’ll need to be processed or discarded somehow.
-Step 2: With a Spliter, split Limestone, Sand and Gravel.
-Step 3: Use Sand and Gravel in a Constructor to produce Aggregate. Also bring Limestone to a Furnace to procude Lime.
-Step 4: The Furnaces produces Carbon Dioxide in the process, in the beggining the best to do with it is discard in a AWESOME Sink.
-Step 5: Bring Lime to another Furnace to procuce Cement.
-Step 6: Remember to discard Carbon Dioxide of this furnace as well.
-Step 4: Combine Aggregate with Cement to produce concrete in a Assembler. For start you don’t have to think in other kinds of concrete.
-
 ** Starter Production Chain Layout
    This layout will guide you in setting up an efficient iron production line in the beginning:
 

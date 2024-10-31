@@ -7,7 +7,7 @@
    Found in [[Resource-Nodes][Nodes]] — specific points across the landscape — these resources are vital for early production. *Miners* can automate the collection of ores, while *Oil Extractors* tap into oil Nodes to fuel advanced production lines and power generation.
 
 *** Water, Nitrogen & Oil Wells
-   Some resources like *water*, *nitrogen*, and *oil* are located in specialized [[Wells][https://github.com/knightinwhite/SRM/wiki/Resource-Nodes#resource-wells]], which require *Well Pressurizers* to prepare for extraction. Once pressurized, *Well Extractors* can efficiently draw these resources, supporting key production processes, cooling systems, and fuel supplies.
+   Some resources like *water*, *nitrogen*, and *oil* are located in specialized [[https://github.com/knightinwhite/SRM/wiki/Resource-Nodes#resource-wells][Wells]], which require *Well Pressurizers* to prepare for extraction. Once pressurized, *Well Extractors* can efficiently draw these resources, supporting key production processes, cooling systems, and fuel supplies.
 
 *** Brine
    The seas of Massage-2 (AB)b are rich in *Brine*, a valuable raw material easily gathered with *Water Extractors*. Brine can be rapidly collected, though it often requires desalination before it’s ready for use in most factory applications.

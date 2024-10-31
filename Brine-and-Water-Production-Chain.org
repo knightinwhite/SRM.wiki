@@ -1,0 +1,82 @@
+** Overview
+   This page covers the basic brine and water production chain, from extraction to refined materials, with tips on maximizing efficiency and output.
+
+   Brine, a highly concentrated saltwater solution, is essential for extracting minerals and producing chemicals. Proper processing of brine supports a range of industrial applications, including energy production and chemical manufacturing.
+
+** Brine Extraction
+   - *Location*: Sea of Massage -2 (AB)b
+   - *Extraction Method*: Requires a Water Extractor placed in the Sea of Massage -2 (AB)b to collect brine directly from the environment.
+   - *Byproducts*: None
+
+** Water Extraction
+   - *Location*: Water Wells
+   - *Extraction Method*: Requires a Well Pressuriser and Well Extractors placed in the Water Well to collect water.
+   - *Byproducts*: None
+
+** Primary Brine Processing
+   Raw brine undergoes initial processing to extract valuable components.
+
+   | *Products*         | *Facility*          | *Other Ingredients* | *Byproducts*           | *Description*                                              | *Uses*                                                |
+   |--------------------+---------------------+----------------------+------------------------+------------------------------------------------------------+-------------------------------------------------------|
+   | Magnesium, Sodium Chloride, Steam       | Desalination Plant  | Brine                  | Water                  | Brine is desalinated to yield Magnesium, Sodium Chloride, and Steam. | Used in chemical manufacturing and salt production.   |
+   | Steam, Chlorine Gas, Hydrogen, Sodium Hydroxide | Electrolyzer | Brine | None | Brine is electrolyzed to produce Steam, Chlorine Gas, Hydrogen, and Sodium Hydroxide. | Used in energy production, water treatment, and industrial applications. |
+
+** Primary Water Processing
+   Basic processing of **Steam** and **Water** for reuse or further refinement in other industrial applications.
+
+   | *Product*         | *Facility*           | *Ingredients*              | *Byproducts*           | *Description*                                               | *Uses*                                                      |
+   |-------------------+----------------------+----------------------------+------------------------+-------------------------------------------------------------+-------------------------------------------------------------|
+   | Water             | Water Treatment Plant | Steam                     | None                   | Steam is condensed to produce Water, ideal for reuse in various processes.                        | Used as a base ingredient in multiple industrial processes. |
+   | Steam             | Water Treatment Plant | Water                      | None                   | Water is boiled to create Steam, a versatile energy source and processing input.                   | Used in heating, desalination, and electrolysis processes.  |
+
+** Secondary Processing
+   Advanced uses for **Water** and **Steam** in the production of various industrial compounds and fuels.
+
+   | *Product*         | *Facility*           | *Ingredients*              | *Byproducts*           | *Description*                                               | *Uses*                                                      |
+   |-------------------+----------------------+----------------------------+------------------------+-------------------------------------------------------------+-------------------------------------------------------------|
+   | Aggregate         | Former               | Water, Limestone           | None                   | Water and Limestone are combined to produce Aggregate, a foundational material for construction.   | Used in concrete and construction material production.      |
+   | Concrete          | Assembler            | Cement, Aggregate, Water   | None                   | Cement is mixed with Aggregate and Water to create a dense, moldable material.                      | Foundational material for factory expansions and robust building structures. |
+   | Hydrogen          | Chemical Plant       | Naphtha, Steam             | CO₂                    | Steam reforming of naphtha produces hydrogen, a clean-burning fuel for advanced systems.           | Used in energy production and industrial processes.         |
+   | Sodium Hydroxide  | Water Treatment Plant | Water, Chlorine Gas       | Hydrogen               | Water and Chlorine Gas are electrolyzed to yield Sodium Hydroxide, a powerful industrial base.      | Used in pH regulation and chemical manufacturing.           |
+   | Sulfuric Acid     | Chemical Plant       | Water, Sulfur Dioxide      | None                   | Water reacts with sulfur dioxide to form sulfuric acid, an essential compound for ore processing.   | Used in copper and mineral refining processes.              |
+   | Syngas            | Chemical Plant       | Coal, Steam, Oxygen        | CO₂, Steam             | Coal is processed with Steam and Oxygen to produce Syngas, used as a fuel and chemical feedstock.   | Base for Methanol and advanced fuels.                       |
+   | Syngas            | Chemical Plant       | Coal Coke, Steam, Oxygen   | CO₂, Steam             | More efficient production of Syngas with Coal Coke instead of Coal.                                 | Base for Methanol and advanced fuels.                       |
+   | Syngas            | Chemical Plant       | Naphtha, Steam, Oxygen     | CO₂, Steam             | Produced from naphtha via partial oxidation or reforming, Syngas is a versatile fuel and chemical feedstock. | Base for Methanol, hydrogen, and synthetic fuel production. |
+   | Syngas            | Chemical Plant       | Fuel Oil, Steam, Oxygen    | CO₂, Steam             | A more efficient Syngas production method using Fuel Oil, producing CO₂ and steam as byproducts.     | Used as a base for Methanol and advanced fuels.            |
+
+** Other Processing
+   Some of the relevant advanced processing steps utilize **Water**, **Sulfuric Acid**, **Sodium Chloride**, **Nitrogen**, and **Hydrogen** to create critical compounds for industrial applications.
+
+   | *Product*                | *Facility*         | *Ingredients*                                     | *Byproducts*          | *Description*                                                                              | *Uses*                                                |
+   |--------------------------+--------------------+--------------------------------------------------+-----------------------+--------------------------------------------------------------------------------------------+-------------------------------------------------------|
+   | Ammonia Gas, Hydrochloric Acid Gas | Chemical Plant   | Water, Sulfuric Acid, Sodium Chloride, Nitrogen, Hydrogen | None               | Multiple inputs react to produce Ammonia and Hydrochloric Acid gases.                      | Used in fertilizer and chemical production.           |
+   | Sodium Carbonate, Carbon Dioxide   | Chemical Plant   | Sodium Chloride, Ammonia Gas, Limestone          | CO₂                  | Sodium Chloride reacts with Ammonia and Limestone to produce Sodium Carbonate and CO₂.      | Used in glassmaking, detergents, and pH regulation.   |
+   | Sodium Chloride, Water, Carbon Dioxide | Chemical Plant | Hydrochloric Acid Gas, Sodium Carbonate         | CO₂, Water           | Hydrochloric Acid Gas reacts with Sodium Carbonate to regenerate Sodium Chloride, with byproducts. | Used in water softening and glass production.         |
+   | Chlorine Gas, Steam                  | Chemical Plant   | Hydrochloric Acid Gas, Oxygen                    | Steam                | Hydrochloric Acid Gas is oxidized with Oxygen to yield Chlorine Gas and Steam.              | Used in water treatment, bleach production, and disinfectants. |
+
+** Other Sources of Water, Steam, and Brine
+   Additional uses of **Water**, **Steam**, and **Brine** in various production chains.
+
+   | *Product*         | *Facility*           | *Ingredients*              | *Byproducts*           | *Description*                                               | *Uses*                                                      |
+   |-------------------+----------------------+----------------------------+------------------------+-------------------------------------------------------------+-------------------------------------------------------------|
+   | Molten Iron       | Furnace              | Iron Pellets, Hydrogen     | Steam, Molten Slag     | Iron Pellets are reduced in the Furnace using Hydrogen, producing Molten Iron, Steam, and Molten Slag. | Base material for casting Iron Ingots or other iron products. |
+   | Methanol          | Chemical Plant       | Syngas, Hydrogen, Copper Powder | Water             | Syngas is converted into Methanol with Hydrogen and Copper as a catalyst, generating Water as a byproduct. | Refined into higher energy fuels.                           |
+   | SynFuel           | Refinery             | Methanol                   | Water                  | High-energy synthetic fuel derived from methanol, ideal for engines and high-power applications.     | Powers high-energy machinery, vehicles, and premium generators. |
+   | Acetone           | Chemical Plant       | Propylene, Catalyst        | Water                  | Propylene is processed into Acetone with a catalyst, producing Water as a byproduct.                | Used in plastics and synthetic fibers.                      |
+
+** Energy Production
+   Products from brine processing and secondary processing can be used to generate energy.
+
+   | *Energy Source*    | *MJ/Kg*     | *Description*                                                                                   |
+   |--------------------+-------------+-------------------------------------------------------------------------------------------------|
+   | Hydrogen           | 120 MJ/kg   | Clean-burning, high-density fuel produced from electrolysis or steam reforming.                 |
+   | Syngas             | 20 MJ/kg    | Versatile fuel derived from steam reforming of coal, naphtha, or fuel oil.                      |
+   | SynFuel            | 44 MJ/kg    | High-energy synthetic fuel derived from methanol, suitable for engines and machinery.           |
+
+** Production Tips
+   - *Optimize Extraction*: Ensure Water Extractors are placed in the Sea of Massage -2 (AB)b to maximize brine output.
+   - *Efficient Processing Layout*: Place desalination plants and electrolysis units near extraction sites to streamline processing.
+   - *Resource Management*: Use storage for excess products, particularly Sodium Chloride and Magnesium, to avoid production bottlenecks.
+
+** Conclusion
+   The Brine and Water Production Chain provides essential minerals and chemicals for a variety of industrial applications. Efficient management of brine processing supports scalability, with clean-burning energy sources and high-purity chemicals for advanced production needs.

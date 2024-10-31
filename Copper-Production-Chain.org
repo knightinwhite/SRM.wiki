@@ -1,0 +1,56 @@
+   This page covers the basic copper production chain, from extraction to final products, with tips on maximizing efficiency and output.
+
+** Overview
+   Copper is a versatile material used extensively in electronics, wiring, and various industrial applications. Refining copper enables advanced manufacturing and supports critical factory infrastructure.
+
+** Copper Extraction
+   - *Node Type*: Copper Node
+   - *Extraction Method*: Requires a Miner placed on a Copper Node to automatically harvest copper ore.
+
+** Primary Copper Processing
+   Once copper ore is extracted, it undergoes initial processing steps to produce materials suitable for smelting and refining.
+
+   | *Product*         | *Byproducts* | *Facility*   | *Description*                                                                                     | *Uses*                                               |
+   |-------------------+--------------+--------------+---------------------------------------------------------------------------------------------------+------------------------------------------------------|
+   | Copper Concentrate| None         | Former       | Copper Ore is processed into Copper Concentrate in a Former, providing a high-purity input for smelting. | Used as high-efficiency input for producing Molten Copper. |
+
+** Further Processing
+   Copper Concentrate is further processed through smelting and refining stages to produce usable copper products.
+
+   | Product              | Facility     | Ingredients            | Byproducts       | Description                                                                                         | Uses                                                                                   |
+   |----------------------+--------------+------------------------+------------------+-----------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------|
+   | Molten Copper        | Furnace      | Copper Concentrate     | Sulfur Dioxide, Molten Slag | Copper Concentrate is smelted in a Furnace, producing Molten Copper, Sulfur Dioxide, and Molten Slag. | Base material for casting Copper Ingots or other copper products.                   |
+   | Copper Ingot         | Former       | Molten Copper          | None             | Molten Copper is solidified into Copper Ingots, ready for further processing.                       | Base component for various copper products.                                           |
+   | Copper Plate         | Former       | Copper Ingot           | None             | Copper Ingots are rolled into plates, providing a base for sheets, bussbars, and pipes.             | Foundational material for structural and conductive uses.                             |
+   | Copper Rod           | Former       | Copper Ingot           | None             | Copper Ingots are shaped into rods, serving as the base for wire production.                         | Used to create Copper Wire.                                                            |
+   | Copper Powder        | Grinder      | Copper Ingot           | None             | Copper Ingots are ground into a fine powder for high-precision applications and alloy production.   | Used in electronics manufacturing and specialized alloy components.                    |
+   | Copper Sheet         | Former       | Copper Plate           | None             | Copper Plates are rolled into sheets, useful in electronic assemblies and conductive surfaces.       | Used in electronic casings, heat dissipation, and structural components.              |
+   | Copper Bussbar       | Former       | Copper Plate           | None             | Copper Plates are formed into bussbars, used for distributing electrical power efficiently.          | Essential in high-power electrical systems and assemblies.                            |
+   | Copper Pipe          | Former       | Copper Plate           | None             | Copper Plates are shaped into pipes, necessary for fluid and gas transport.                          | Used in fluid transfer systems and industrial setups.                                 |
+   | Copper Wire          | Former       | Copper Rod             | None             | Copper Rods are drawn into Copper Wire, enabling electrical conductivity.                            | Used in wiring and further refined into Cable.                                         |
+   | Cable                | Former       | Copper Wire            | None             | Copper Wire is further refined into Cable, which enhances conductivity for electrical applications.  | Essential for electric components and connections.                                    |
+
+** Production Tips
+   - *Optimize Mining*: Equip miners on Copper Nodes with Power Shards to increase output, especially if demand for copper wiring is high.
+   - *Processing Layout*: Position Formers, Furnaces, and other facilities close to Copper Nodes to reduce transport time.
+   - *Upgrade Efficiency*: Use Storage Containers, Dimensional Depos and AWESOME Sinks to handle surplus products and byproducts to avoid production bottlenecks.
+
+** Starter Production Chain Layout
+   This layout will guide you in setting up an efficient copper production line in the beginning:
+
+   *Step 1*: Place a Miner on a Copper Node. This will also extract Cobalt and Nickel alongside Copper Ore. Use a Splitter to separate these additional resources and direct them to an AWESOME Sink.
+
+   *Step 2*: Transfer Copper Ore to a Former to produce Copper Concentrate, which provides a high-purity input for smelting.
+
+   *Step 3*: Move Copper Concentrate to a Furnace. This will produce Molten Copper with Sulfur Dioxide and Molten Slag as byproducts. Both can be discarded or processed further, in the star is best use a AWESOME Sink for the Sulfur Dioxide and use the slag for Aggregate generation.
+
+   *Step 4*: Transfer Molten Slag to a Former to solidify it into Slag. Pass the Slag through another Former to convert it into Aggregate. Use it for concrete making or discard it in an AWESOME Sink if not required.
+
+   *Step 5*: Transfer the Molten Copper to another Former to produce Copper Ingots, which serve as the base material for various copper products.
+
+   *Step 6*: Route Copper Ingots to Formers to produce Copper Rods and Copper Plates as needed:
+      - *Copper Rods*: Can be processed into Copper Wire, and then into Cable for electrical applications.
+      - *Copper Plates*: Used to create Copper Sheets, Copper Bussbars, or Copper Pipes for various conductive and structural needs.
+
+** Conclusion
+   Mastering the copper production chain is key to advancing electronics, wiring, and machinery in your factory. Efficient management of copper resources will support both foundational production and specialized manufacturing needs as you expand.

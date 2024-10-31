@@ -1,0 +1,49 @@
+** FAQ - Frequently Asked Questions
+   This page addresses common questions about the mod, covering topics from gameplay mechanics to technical troubleshooting.
+
+** General Questions
+   - *What is the goal of this mod?*
+     - This mod aims to create an industrially realistic version of the resource production chains, closely mirroring real-life processes in resource extraction, refining, and manufacturing.
+
+   - *Why are there multiple processing steps for each resource?*
+     - The mod is designed to reflect real-world industry, where resources typically undergo multiple steps before reaching their final forms. This adds depth and encourages strategic planning.
+
+   - *Are there unique resources not present in the vanilla game?*
+     - Yes, some resources, like *Vanadium* and *Brine*, are unique to this mod and play a key role in specific production chains.
+
+   - *Are there unique buildings not present in the vanilla game?*
+     - Yes, some, like the **Chemical Plant** and the **Air Extractor**, however, most of them are vanilla buildings repurposed.
+
+** Gameplay Issues
+   - *I can't find Quartz!*
+     - Quartz nodes don’t exist directly; you’ll need to mine it from *Granitoid Nodes* along with *Rutile* and *Tin*.
+
+   - *Why are my Water Extractors getting Brine, not Water?*
+     - Massage-2 (AB)b water bodies contain Brine due to high salt concentration (~30%). That’s why we don’t have watery life in this environment. If you need pure water, you must retrieve it through alternative methods.
+
+** Gameplay Questions
+   - *What should I do with unwanted byproducts?*
+     - Use **AWESOME Sinks** to dispose of any excess byproducts, or store them in separate containers to keep production lines clear.
+
+   - *Why are sulfur dioxide and other gases included in the production chains?*
+     - Byproducts like **sulfur dioxide** and **carbon dioxide** add realism, representing industrial emissions. Most byproducts may also have additional uses in advanced production recipes.
+
+   - *Why is my factory experiencing production bottlenecks?*
+     - Bottlenecks can occur due to inefficient processing layouts or storage overflow. SRM has a lot of byproducts and co-products. Ensure they have proper disposal (like AWESOME Sinks) and that primary inputs and outputs are adequately stored.
+
+** Planned Features and Updates
+   - *Will new resources or processing chains be added in future updates?*
+     - Likely, yes, with ongoing improvements to enhance gameplay and align more closely with real-world industry.
+
+   - *Is there a roadmap for upcoming features?*
+     - We have a loose internal roadmap. Planned additions may include further industry chains and realism improvements.
+
+   - *How can I give feedback or request features?*
+     - Feedback is always welcome! Contact us directly through the Satisfactory Modding Discord.
+
+   - *When will we have a new update?*
+     - When we have it, we have it.
+
+---
+
+**Note**: This FAQ will be updated as new features are added or common questions arise. Be sure to check back regularly for the latest information!

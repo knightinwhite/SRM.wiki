@@ -1,4 +1,3 @@
-** Production Chain Overview
    This page serves as a central hub for accessing each production chain in the game. Below, you'll find links to every resource chain, from raw extraction to advanced products, providing a streamlined way to navigate each production process.
 
 ** Available Production Chains

@@ -1,0 +1,83 @@
+** Overview
+   This page covers the complete oil production chain, from extraction to advanced refined products, with strategies for optimizing efficiency and resource management.
+
+   Oil is a critical resource used in energy production, advanced fuel creation, and as a feedstock for various chemical and plastic products. Proper extraction and refining of oil enable a wide range of applications, from power generation to specialty materials.
+
+** Oil Extraction
+   - *Node Type*: Oil Node
+   - *Extraction Method*: Requires an Oil Extractor placed on an Oil Node to pump crude oil directly from the source.
+   - *Byproducts*: Potential trace extraction of **natural gas**.
+
+** Primary Oil Processing
+   Once crude oil is extracted, it undergoes distillation to produce refined fractions suitable for fuel, chemical, and industrial applications.
+
+   | *Products*               | *Facility*          | *Other Ingredients* | *Byproducts*            | *Description*                                               | *Uses*                                                     |
+   |--------------------------+---------------------+----------------------+--------------------------+-------------------------------------------------------------+------------------------------------------------------------|
+   | Naphtha, Fuel Oil, Bitumen | Refinery          | Crude Oil           | None                     | Fractional distillation of crude oil yields light, middle, and heavy distillates. | Used as feedstock for petrochemicals, fuel blending, and industrial applications.    |
+   | Crude Benzene            | Refinery           | Naphtha             | None                     | Naphtha undergoes catalytic reforming to yield crude benzene, an aromatic hydrocarbon mixture.      | Base for producing pure benzene and other chemicals.        |
+
+** Fuel Processing
+   High-efficiency synthetic fuels and intermediates derived from oil distillates and intermediates.
+
+   | *Product*         | *Facility*         | *Ingredients*                 | *Byproducts*            | *Description*                                               | *Uses*                                                     |
+   |-------------------+--------------------+-------------------------------+--------------------------+-------------------------------------------------------------+------------------------------------------------------------|
+   | Syngas            | Chemical Plant     | Naphtha, Steam, Oxygen        | CO₂, Steam              | Produced from naphtha via partial oxidation or reforming, Syngas is a versatile fuel and chemical feedstock. | Base for Methanol, hydrogen, and synthetic fuel production. |
+   | Syngas            | Chemical Plant     | Fuel Oil, Steam, Oxygen       | CO₂, Steam              | A more efficient Syngas production method using Fuel Oil, producing CO₂ and steam as byproducts.     | Used as a base for Methanol and advanced fuels.            |
+   | Methanol          | Chemical Plant     | Syngas, Hydrogen, Copper Powder | Water                    | Syngas is converted into Methanol with Hydrogen and Copper as a catalyst, generating Water as a byproduct. | Refined into higher-energy fuels and used in chemical production. |
+   | Methanol          | Chemical Plant     | Syngas, Hydrogen, Catalyst   | Water                    | An efficient Methanol synthesis using a different catalyst, generating Water as a byproduct.        | Used in fuel production and as a base for various chemicals. |
+   | SynFuel           | Chemical Plant     | Naphtha, Steam                | Water                    | Naphtha is processed with steam to produce SynFuel, a versatile high-energy fuel.                  | Powers engines, generators, and advanced machinery.       |
+   | SynFuel           | Chemical Plant     | Fuel Oil                      | None                     | Fuel Oil is converted into SynFuel, providing a high-density fuel option.                          | Used in heavy machinery, industrial applications, and power generation. |
+   | Hydrogen          | Chemical Plant     | Naphtha, Steam                | CO₂                      | Hydrogen is derived from steam reforming of naphtha, providing a clean, high-energy fuel.          | Used in advanced energy systems and high-tech machinery.    |
+
+** Plastic Processing
+   Oil distillates are processed into key chemicals and precursors for plastics and synthetic materials.
+
+   | *Product*         | *Facility*         | *Ingredients*                 | *Byproducts*            | *Description*                                               | *Uses*                                                     |
+   |-------------------+--------------------+-------------------------------+--------------------------+-------------------------------------------------------------+------------------------------------------------------------|
+   | Propylene         | Chemical Plant     | Naphtha, Steam                | Ethylene, Butadiene     | Naphtha is steam-cracked to produce Propylene, Ethylene, and Butadiene.                             | Used in plastics and synthetic fibers.                                                |
+   | Benzene           | Refinery           | Crude Benzene, Sulfuric Acid  | None                     | Crude Benzene is refined to pure Benzene, a precursor for many synthetic materials.                | Used in plastics, rubbers, and as a solvent.               |
+   | Acetone           | Chemical Plant     | Propylene, Catalyst           | Water                    | Propylene is processed into Acetone with a catalyst, producing Water as a byproduct.               | Used in plastics and synthetic fibers.                                                |
+   | Phenol            | Chemical Plant     | Benzene, Propylene            | Acetone                  | Benzene and Propylene are processed in the Cumene process to produce Phenol and Acetone.           | Used in plastics, resins, and as a precursor for Bisphenol-A. |
+   | Bisphenol-A       | Refinery           | Phenol, Acetone               | None                     | Phenol is combined with Acetone to produce Bisphenol-A, a key component in polycarbonates and resins. | Used in advanced plastics and resins.                                                 |
+   | Diphenyl Carbonate| Chemical Plant     | Phenol, CO₂                   | None                     | Phenol reacts with CO₂ to create Diphenyl Carbonate, a component for non-phosgene polycarbonate production. | Used in advanced material manufacturing.                                              |
+   | Plastic Granules  | Refinery           | Diphenyl Carbonate, Bisphenol-A | None                  | Processed into Plastic Granules, essential for creating synthetic fibers and durable plastics.      | Used in advanced material manufacturing.                                              |
+
+** Rubber Processing
+   Production of synthetic rubber from petrochemical intermediates.
+
+   | *Product*         | *Facility*         | *Ingredients*                 | *Byproducts*            | *Description*                                               | *Uses*                                                     |
+   |-------------------+--------------------+-------------------------------+--------------------------+-------------------------------------------------------------+------------------------------------------------------------|
+   | Ethylbenzene      | Chemical Plant     | Benzene, Ethylene             | None                     | Benzene reacts with Ethylene to produce Ethylbenzene, a precursor for Styrene.                       | Used to produce Styrene for synthetic rubber.                                          |
+   | Styrene           | Chemical Plant     | Ethylbenzene                  | Hydrogen                 | Ethylbenzene is dehydrogenated to produce Styrene, a key ingredient in synthetic rubber.             | Used in synthetic rubber and plastic production.                                       |
+   | Synthetic Rubber  | Polymerization Plant | Styrene, Butadiene         | None                     | Styrene and Butadiene are polymerized to create Synthetic Rubber (SBR), used in various industrial applications. | Used in tires, hoses, seals, and other durable products. |
+
+** Other Processing
+   Distillates and heavy byproducts from oil refining are processed into specialty products and construction materials.
+
+   | *Product*         | *Facility*         | *Ingredients*                 | *Byproducts*            | *Description*                                               | *Uses*                                                     |
+   |-------------------+--------------------+-------------------------------+--------------------------+-------------------------------------------------------------+------------------------------------------------------------|
+   | Asphalt           | Refinery           | Bitumen                       | None                     | Bitumen from heavy distillation is processed into asphalt for construction.                         | Essential for road-building and construction.              |
+   | Aspirinic Inhaler | Chemical Plant     | Phenol, CO₂                   | None                     | Phenol is combined with CO₂ to produce a pharmaceutical inhaler, symbolizing a health product.       | Used as a consumable for health recovery.                                             |
+
+
+** Energy Production
+   Oil-based fuels provide high-energy options essential for machinery, transportation, and advanced applications.
+
+   - *Crude Oil*: Used as a basic, unrefined fuel but is more effective when processed into higher-grade products.
+   - *SynFuel*: Produced from **naphtha** or **fuel oil**, SynFuel is a versatile, high-energy fuel suitable for engines and machinery.
+   - *Fuel Oil*: A dense, middle distillate fuel, often used directly in heavy machinery and industrial power systems.
+   - *Syngas*: Produced from naphtha or fuel oil, Syngas serves as a direct fuel or chemical feedstock.
+   - *Methanol*: A clean-burning fuel derived from Syngas, useful in fuel production and chemical manufacturing.
+   - *Hydrogen*: Produced through steam reforming of **naphtha**, providing a high-density, clean-burning fuel ideal for advanced setups.
+
+   | *Energy Source*    | *MJ/Kg*     | *Description*                                                                                   |
+   |--------------------+-------------+-------------------------------------------------------------------------------------------------|
+   | Crude Oil          | 42 MJ/kg    | Raw fuel source suitable for low-efficiency applications.                                       |
+   | SynFuel            | 44 MJ/kg    | High-energy synthetic fuel derived from naphtha or fuel oil, used in engines and machinery.     |
+   | Fuel Oil           | 43 MJ/kg    | Dense fuel ideal for heavy industrial applications and power generation.                        |
+   | Syngas             | 20 MJ/kg    | Versatile fuel and feedstock for methanol and hydrogen production.                              |
+   | Methanol           | 22 MJ/kg    | Clean-burning fuel, often further refined into SynFuel.                                         |
+   | Hydrogen           | 120 MJ/kg   | Clean-burning, high-density fuel from steam reforming, suitable for high-tech machinery.        |
+
+** Conclusion
+   The Oil Production Chain offers a comprehensive pathway from basic oil extraction to high-value materials and fuels. With diverse applications in plastics, rubbers, synthetic fuels, and construction, this chain supports efficient resource management, scalable fuel production, and advanced material synthesis.

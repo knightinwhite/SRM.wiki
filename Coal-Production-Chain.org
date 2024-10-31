@@ -16,25 +16,36 @@
    | Coal Coke        | Furnace         | None              | Coke Oven Gas, Crude Tar | Coal is heated in a Furnace to produce Coal Coke           | Essential in metallurgy and fuel production.          |
 
 ** Fuel Processing
-   Coal products like Coal, Coal Coke, Syngas, and Benzole are refined for advanced fuel production.
+   High-efficiency fuels derived from coal-based products and intermediates.
 
    | Product              | Facility         | Ingredients                  | Byproducts               | Description                                                                                         | Uses                                                                                   |
    |----------------------+------------------+------------------------------+--------------------------+-----------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------|
+   | Coal Refuse Fuel     | Former           | Coal Refuse, Limestone       | None                     | Coal Refuse is combined with Limestone to create Coal Refuse Fuel, a clean-burning fuel.             | Used for early-game energy generation.                                                |
    | Syngas               | Chemical Plant   | Coal, Steam, Oxygen          | CO₂, Steam               | Coal is processed with Steam and Oxygen to produce Syngas, used as a fuel and chemical feedstock.    | Base for Methanol and advanced fuels.                                                 |
    | Syngas               | Chemical Plant   | Coal Coke, Steam, Oxygen     | CO₂, Steam               | More efficient production of Syngas with Coal Coke instead of Coal.                                  | Base for Methanol and advanced fuels.                                                 |
-   | Coal Refuse Fuel     | Former           | Coal Refuse, Limestone       | None                     | Coal Refuse is combined with Limestone to create Coal Refuse Fuel, a clean-burning fuel.             | Used for early-game energy generation.                                                |
-   | Benzole              | Refinery         | Impure Benzole, Sulfuric Acid| None                     | Impure Benzole is refined into Benzole, providing an alternative fuel.                              | Used in industrial fuel applications.                                                 |
-   | Methanol             | Chemical Plant   | Syngas, Hydrogen, Copper Powder | Water                    | Syngas is converted into Methanol with Hydrogen as a catalyst, generating Water as a byproduct.      | Refined into higher energy fuels.                                                     |
+   | Methanol             | Chemical Plant   | Syngas, Hydrogen, Copper Powder | Water                    | Syngas is converted into Methanol with Hydrogen and Copper as a catalyst, generating Water as a byproduct.      | Refined into higher energy fuels.                                                     |
    | Methanol             | Chemical Plant   | Syngas, Hydrogen, Catalyst   | Water                    | More efficient production of Methanol with Catalyst instead of Copper Powder                         | Refined into higher energy fuels.                                                     |
-   | Propylene            | Chemical Plant   | Methanol                     | Water                    | Methanol is processed into Propylene, generating Water as a byproduct.                               | Used in plastics and synthetic fibers.                                                |
-   | Gasoline             | Chemical Plant   | Methanol                     | Water                    | Methanol is refined into Gasoline, a high-energy fuel, with water as a byproduct.                    | Used in engines and high-demand energy applications.                                  |
-
+   | Hydrogen             | Chemical Plant   | Syngas, Steam                | CO₂                      | Produced from Syngas via water-gas shift reaction, creating a clean-burning fuel.                   | Used in advanced energy systems, high-tech machinery, and as a chemical feedstock.     |
+   | LPG                  | Refinery   | Propylene                    | None                     | Derived from propylene, LPG is a clean-burning fuel suitable for portable and small-scale applications.| Used in portable generators, heating, and isolated machinery setups.                 |
+   | SynFuel              | Refinery   | Methanol                     | Water                    | High-energy synthetic fuel derived from methanol, ideal for engines and high-power applications.    | Powers high-energy machinery, vehicles, and premium generators.                        |
+   
 ** Plastic Processing
    Phenol is refined into plastics and synthetic materials.
 
    | Product              | Facility         | Ingredients                  | Byproducts               | Description                                                                                         | Uses                                                                                   |
    |----------------------+------------------+------------------------------+--------------------------+-----------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------|
-   | Phenol               | Refinery         | Impure Phenol, Sulfuric Acid | None                     | Impure Phenol is refined into pure Phenol, a precursor for synthetic materials.                     | Used in industrial applications and plastics.                                         |
+   | Naphtha              | Refinery          | Coal                          | Heavy Oil Residue         | Coal is processed into synthetic fuels, with Naphtha as one of the lighter fractions.             | Used as a feedstock for petrochemicals or SynFuel blending.                           |
+   | Tar                  | Refinery         | Crude Tar                    | Crude Benzene, Crude Phenol | Crude Tar is refined into components, which are further processed.                                 | Used in industrial fuel applications.                                                 |
+   | Benzene              | Refinery         | Crude Benzene, Sulfuric Acid | None                    | Crude Benzene is refined into Benzene, which can be further processed.                                 | Used in industrial fuel applications.                                                 |
+   | Phenol               | Refinery         | Crude Phenol, Sulfuric Acid | None                     | Crude Phenol is refined into pure Phenol, a precursor for synthetic materials.                     | Used in industrial applications and plastics.                                         |
+   | Rubber               | Chemical Plant     | Benzene, Butadiene        | None             | Benzene is hydrogenated in the presence of Nickel Powder to create Cyclohexane.                    | Used in further synthesis for Adipic Acid.        |
+   | Cyclohexane          | Chemical Plant     | Benzene, Hydrogen, Nickel Powder | None             | Benzene is hydrogenated in the presence of Nickel Powder to create Cyclohexane.                    | Used in further synthesis for Adipic Acid.        |
+   | Adipic Acid          | Chemical Plant     | Cyclohexane, Oxygen             | None             | Cyclohexane is oxidized with Oxygen to produce Adipic Acid.                                        | Used as one of the monomers for Nylon production. |
+   | Hexamethylenediamine | Chemical Plant     | Benzene                         | None             | Benzene is converted through multiple reactions to produce Hexamethylenediamine.                   | Combined with Adipic Acid to form Nylon.          |
+   | Molten Nylon         | Refinery           | Adipic Acid, Hexamethylenediamine | Water          | Adipic Acid and Hexamethylenediamine are polymerized to produce Nylon, with Water as a byproduct. | Durable synthetic fiber with industrial uses.     |
+   | Nylon Fiber          | Former            | Molten Nylon                 | None              | Molten Nylon is extruded into fine fibers, which are cooled and spooled.                           | Used in textiles, industrial fabrics, and ropes.           |
+   | Nylon Sheet          | Former            | Molten Nylon                 | None              | Molten Nylon is formed into small pellets, suitable for remelting in molding processes.            | Used as raw material for plastic molding and extrusion.    |
+   | Propylene            | Chemical Plant   | Naphtha, Steam                | Ethylene, Butadiene         | Methanol is processed into Propylene, generating Water as a byproduct.                               | Used in plastics and synthetic fibers.                                                |
    | Acetone              | Chemical Plant   | Propylene, Catalyst          | Water                    | Propylene is processed into Acetone with a catalyst, producing Water as a byproduct.                 | Used in plastics and synthetic fibers.                                                |
    | Bisphenol-A          | Refinery         | Phenol, Acetone              | None                     | Phenol is combined with Acetone to produce Bisphenol-A, a key component in polycarbonates and resins.| Used in advanced plastics and resins.                                                 |
    | Diphenyl Carbonate   | Chemical Plant   | Phenol, CO₂                  | None                     | Phenol reacts with CO₂ to create Diphenyl Carbonate, a component for non-phosgene polycarbonate production. | Used in advanced material manufacturing.                                              |
@@ -46,7 +57,6 @@
 
    | Product              | Facility         | Ingredients                  | Byproducts               | Description                                                                                         | Uses                                                                                   |
    |----------------------+------------------+------------------------------+--------------------------+-----------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------|
-   | Tar                  | Refinery         | Crude Tar                    | Impure Benzole, Impure Phenol | Crude Tar is refined into components, which are further processed.                                 | Used in industrial fuel applications.                                                 |
    | Asphalt              | Refinery         | Tar                          | None                     | Tar is processed into Asphalt, providing a durable material for building roads.                      | Essential for road-building projects.                                                 |
    | Aspirinic Inhaler    | Chemical Plant   | Phenol, CO₂                  | None                     | Phenol is combined with CO₂ to produce the Aspirinic Inhaler, a consumable health product.           | Used as a consumable for health recovery.                                             |
 
@@ -55,17 +65,20 @@
 
    - *Coal*: Traditionally burned for power generation, Coal produces high levels of thermal energy but also releases CO₂ and other pollutants.
    - *Coal Coke*: A more refined, carbon-rich product, Coal Coke burns more cleanly and is often used in industries requiring intense heat, such as steel production.
-   - *Syngas*: A synthetic gas derived from coal, Syngas is a versatile fuel used in power generation, heating, and as a chemical feedstock for methanol and other fuels.
-   - *Methanol*: Methanol is an intermediate energy source that can be used as fuel directly or refined further into other high-energy fuels.
-   - *Propylene and Benzole*: Derived from methanol and tar distillation, these are used primarily as chemical feedstocks, though benzole can also serve as an alternative industrial fuel.
-   - *Gasoline*: Synthesized from methanol derivatives, Gasoline is a high-energy fuel suitable for engines and high-demand power applications.
+   - *Syngas*: A synthetic gas derived from coal or coal coke, used as fuel for electricity generation or as a feedstock for producing methanol and other fuels.
+   - *Methanol and SynFuel*: Methanol is converted into SynFuel, a high-energy synthetic fuel for high-demand applications, offering a premium energy source for late-game use.
+   - *LPG*: A clean-burning, portable fuel used in smaller-scale applications or off-grid setups.
+   - *Hydrogen*: Produced from syngas, Hydrogen offers a high-density, clean fuel option ideal for advanced systems and machinery.
 
    | *Energy Source*    | *MJ/Kg*     | *Description*                                                                                   |
    |--------------------+-------------+-------------------------------------------------------------------------------------------------|
    | Coal               | 24 MJ/kg    | High-energy traditional fuel, used in power plants and heating applications.                    |
    | Coal Coke          | 29 MJ/kg    | Refined coal product with higher energy density, used for industrial heating and metallurgy.    |
-   | Syngas             | 15-20 MJ/kg | Versatile synthetic gas, used in power generation and as a chemical feedstock.                 |
-   | Methanol           | 22 MJ/kg    | Intermediate energy source, refined further into high-energy fuel for transport and power.     |
-   | Benzole            | 42 MJ/kg    | Alternative industrial fuel derived from tar, with high energy density.                        |
-   | Propylene          | 46 MJ/kg    | High-energy feedstock, suitable for both chemical synthesis and direct fuel applications.      |
-   | Gasoline           | 44 MJ/kg    | High-energy fuel, suitable for engines and high-demand power generation applications.          |
+   | Syngas             | 20 MJ/kg    | Versatile synthetic gas, used in power generation and as a chemical feedstock.                 |
+   | Methanol           | 22 MJ/kg    | Intermediate energy source, refined further into high-energy SynFuel for transport and power.  |
+   | Hydrogen           | 120 MJ/kg   | High-density, clean-burning fuel used in advanced machinery and energy systems.                |
+   | LPG                | 46 MJ/kg    | Clean-burning fuel ideal for heating, portable systems, and isolated machinery.                |
+   | SynFuel            | 44 MJ/kg    | High-energy synthetic fuel, suitable for high-demand engines and advanced power generation.    |
+
+** Conclusion
+   The Coal Production Chain offers a comprehensive pathway from basic coal extraction to a wide range of fuel and material options. Each fuel product is strategically designed to provide distinct gameplay advantages, supporting various applications, from early-game energy needs to late-game high-efficiency machinery. This chain allows players to scale their energy production and resource management efficiently, with clean alternatives like LPG and Hydrogen supporting sustainable and advanced builds.

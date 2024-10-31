@@ -20,14 +20,9 @@
   - [[FAQ][FAQ]] – Covering mod integration, troubleshooting, and tips for effective setups.
 
 * Resources
-  - [[Raw_Materials][Raw Materials]] – Details on each raw material: locations, extraction methods, and applications.
-  - [[Refined_Materials][Refined Materials]] – Information on refined materials and their industrial uses.
-  - [[Advanced_Recipes][Advanced Recipes]] – Complex recipes for optimized efficiency.
-
-* Production Mechanics
-  - [[Logistics][Logistics]] – Tips for managing supply chains, transport, and storage.
-  - [[Automation][Automation]] – Insights into automated setups to maximize output.
-  - [[Optimization_Tips][Optimization Tips]] – Best practices to reduce bottlenecks and improve throughput.
+  - [[Raw-Materials][Raw Materials]] – Details on each raw material: locations, extraction methods, and applications.
+  - [[Refined-Materials][Refined Materials]] – Information on refined materials and their industrial uses.
+  - [[Advanced-Recipes][Advanced Recipes]] – Complex recipes for optimized efficiency.
 
 * Update Log
   See all updates, upcoming features, and patch notes on our [[Update_Log][Update Log]] page.

@@ -1,0 +1,49 @@
+__NOTOC__
+
+[[https://satisfactory.wiki.gg/images/thumb/4/4e/Limestone.png/120px-Limestone.png]]
+
+== Overview ==
+* '''Resource Type:''' Raw Material
+* '''Stack Size:''' 100
+* '''Obtained From:''' Limestone Node
+* '''Extraction Method:''' Miner
+* '''Byproducts:''' Sand, Gravel
+
+=== Description ===
+Limestone is a foundational resource in construction and industrial processes, commonly used to produce concrete and other materials. When processed through various steps, it provides several essential components for factory expansion and infrastructure.
+
+== Produced By ==
+Limestone can be obtained from the following sources:
+
+{| class="wikitable"
+|+ 
+! Source               !! Facility          !! Byproducts          
+|-
+| Limestone Node       || Miner             || Sand, Gravel       
+|}
+
+== Produced With ==
+The following table details the processing stages Limestone undergoes, including the facilities and any byproducts generated.
+
+{| class="wikitable"
+|+ Processing Stages for Limestone
+! Process               !! Facility          !! Inputs                  !! Outputs               !! Byproducts         !! Description
+|-
+| Raw Extraction        || Miner             || Limestone Node          || Limestone, Sand, Gravel || None            || Direct mining from a Limestone Node produces raw Limestone along with Sand and Gravel.
+|-
+| Calcination           || Furnace           || Limestone               || Lime                  || CO₂                || Limestone is heated to a high temperature to produce Lime, releasing carbon dioxide in the process.
+|-
+| Aggregate Formation   || Former            || Limestone, Water        || Aggregate             || None               || Limestone is combined with Water to produce Aggregate, essential for concrete and construction.
+|-
+| Concrete Production   || Assembler         || Cement, Aggregate, Water || Concrete             || None               || Cement is mixed with Aggregate and Water to create robust concrete.
+|}
+
+== Milestones ==
+Limestone is an essential component in the following milestones:
+
+* Concrete Production Schematic
+* Aggregate Formation Schematic
+* Calcination for Lime Production Schematic
+
+[[Category:Resources]]
+[[Category:Raw Materials]]
